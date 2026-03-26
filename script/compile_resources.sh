@@ -6,8 +6,12 @@ shopt -s failglob
 MB_SERVER_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/../" && pwd)
 cd "$MB_SERVER_ROOT"
 
-if [[ "$NO_YARN" != "1" ]]; then
-    yarn
+if [[ "$NO_DEPS_INSTALL" != "1" ]]; then
+    if command -v bun > /dev/null 2>&1; then
+        bun install
+    elif [[ "$NO_YARN" != "1" ]]; then
+        yarn
+    fi
 fi
 
 source script/functions.sh
