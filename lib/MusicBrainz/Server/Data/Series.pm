@@ -20,24 +20,14 @@ use MusicBrainz::Server::Entity::Series;
 use MusicBrainz::Server::Entity::SeriesType;
 
 extends 'MusicBrainz::Server::Data::Entity';
-with 'MusicBrainz::Server::Data::Role::Relatable',
-     'MusicBrainz::Server::Data::Role::GIDRedirect',
-     'MusicBrainz::Server::Data::Role::Name',
-     'MusicBrainz::Server::Data::Role::Annotation' => { type => 'series' },
-     'MusicBrainz::Server::Data::Role::Alias' => { type => 'series' },
-     'MusicBrainz::Server::Data::Role::GIDEntityCache',
-     'MusicBrainz::Server::Data::Role::PendingEdits' => { table => 'series' },
-     'MusicBrainz::Server::Data::Role::LinksToEdit' => { table => 'series' },
+with 'MusicBrainz::Server::Data::Role::CoreEntity' => { type => 'series' },
      'MusicBrainz::Server::Data::Role::Merge',
-     'MusicBrainz::Server::Data::Role::Tag' => { type => 'series' },
-     'MusicBrainz::Server::Data::Role::DeleteAndLog' => { type => 'series' },
      'MusicBrainz::Server::Data::Role::Subscription' => {
         table => 'editor_subscribe_series',
         column => 'series',
         active_class => 'MusicBrainz::Server::Entity::Subscription::Series',
         deleted_class => 'MusicBrainz::Server::Entity::Subscription::DeletedSeries',
-     },
-     'MusicBrainz::Server::Data::Role::Collection';
+     };
 
 sub _type { 'series' }
 

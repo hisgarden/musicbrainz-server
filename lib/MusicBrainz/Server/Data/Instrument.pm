@@ -11,26 +11,8 @@ use MusicBrainz::Server::Data::Utils qw(
 use MusicBrainz::Server::Entity::Instrument;
 
 extends 'MusicBrainz::Server::Data::Entity';
-with 'MusicBrainz::Server::Data::Role::Relatable',
-     'MusicBrainz::Server::Data::Role::GIDRedirect',
-     'MusicBrainz::Server::Data::Role::Name',
-     'MusicBrainz::Server::Data::Role::Annotation' => {
-        type => 'instrument',
-     },
-     'MusicBrainz::Server::Data::Role::Alias' => { type => 'instrument' },
-     'MusicBrainz::Server::Data::Role::GIDEntityCache',
-     'MusicBrainz::Server::Data::Role::DeleteAndLog' => {
-        type => 'instrument',
-     },
-     'MusicBrainz::Server::Data::Role::PendingEdits' => {
-        table => 'instrument',
-     },
-     'MusicBrainz::Server::Data::Role::LinksToEdit' => {
-        table => 'instrument',
-     },
+with 'MusicBrainz::Server::Data::Role::CoreEntity' => { type => 'instrument' },
      'MusicBrainz::Server::Data::Role::Merge',
-     'MusicBrainz::Server::Data::Role::Tag' => { type => 'instrument' },
-     'MusicBrainz::Server::Data::Role::Collection',
      'MusicBrainz::Server::Data::Role::SelectAll';
 
 sub _type { 'instrument' }
