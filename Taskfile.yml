@@ -213,28 +213,35 @@ tasks:
   # BUILD COMMANDS
   # =====================
   build:
-    desc: Compile all resources (JS + CSS)
+    desc: Compile all resources via Bun (JS + CSS)
     cmds:
       - |
-        echo "Compiling all resources..."
-        script/compile_resources.sh default
+        echo "Compiling all resources via Bun..."
+        bun bun-build.mjs client server
 
   build:client:
-    desc: Compile client JS/CSS only
+    desc: Compile client JS/CSS only (Bun)
     cmds:
       - |
         echo "Compiling client resources..."
-        NO_YARN=1 script/compile_resources.sh client
+        bun bun-build.mjs client
 
   build:server:
-    desc: Compile server bundle only
+    desc: Compile server bundle only (Bun)
     cmds:
       - |
         echo "Compiling server resources..."
-        NO_YARN=1 script/compile_resources.sh server
+        bun bun-build.mjs server
+
+  build:webpack:
+    desc: Compile via webpack (legacy fallback)
+    cmds:
+      - |
+        echo "Compiling via webpack..."
+        NO_DEPS_INSTALL=1 script/compile_resources.sh default
 
   build:watch:
-    desc: Compile in watch mode (for development)
+    desc: Compile in watch mode (webpack — Bun watch TODO)
     cmds:
       - script/compile_resources.sh --watch
 
@@ -351,6 +358,15 @@ tasks:
         fi
         if [ -f "bun.lock" ] || [ -f "bun.lockb" ]; then
           echo "  PRESENT: bun.lock (migration done)"
+        fi
+        echo ""
+
+        echo "--- Bun bundler ---"
+        if [ -f "bun-build.mjs" ]; then
+          echo "  PRESENT: bun-build.mjs (Bun bundler replaces webpack)"
+          echo "  Run: bun bun-build.mjs client server"
+        else
+          echo "  MISSING: bun-build.mjs not found"
         fi
         echo ""
 
