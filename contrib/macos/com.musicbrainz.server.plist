@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<!--
+  MusicBrainz Server — macOS LaunchAgent
+
+  Install:
+    cp contrib/macos/com.musicbrainz.server.plist ~/Library/LaunchAgents/
+    launchctl load ~/Library/LaunchAgents/com.musicbrainz.server.plist
+
+  Uninstall:
+    launchctl unload ~/Library/LaunchAgents/com.musicbrainz.server.plist
+    rm ~/Library/LaunchAgents/com.musicbrainz.server.plist
+
+  Logs:
+    tail -f /tmp/musicbrainz-server.log
+    tail -f /tmp/musicbrainz-server.err.log
+-->
+<dict>
+    <key>Label</key>
+    <string>com.musicbrainz.server</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>plackup</string>
+        <string>-Ilib</string>
+        <string>-r</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <!-- UPDATE THIS to your musicbrainz-server checkout path -->
+    <string>/Users/YOU/musicbrainz-server</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>MUSICBRAINZ_USE_PROXY</key>
+        <string>0</string>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>KeepAlive</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/musicbrainz-server.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/musicbrainz-server.err.log</string>
+</dict>
+</plist>
