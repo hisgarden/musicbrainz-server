@@ -16,7 +16,10 @@ import {execSync} from 'node:child_process';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import {transformSync} from '@babel/core';
+import {transformFromAstSync} from '@babel/core';
+import {parse as hermesParse} from 'hermes-parser';
+import _generate from '@babel/generator';
+const babelGenerate = _generate.default || _generate;
 
 // ---------------------------------------------------------------------------
 // Constants (mirrored from webpack/constants.mjs)
@@ -564,22 +567,16 @@ function assetPlugin() {
 
 function flowStripPlugin() {
   /*
-   * Uses Babel with hermes-parser to strip Flow type annotations and
-   * transform Hermes-specific syntax (match expressions, etc.).
-   * Only @babel/core + hermes parser + flow-strip + react-jsx plugins
-   * are used — no preset-env, no polyfills, no runtime transform.
-   * Bun handles the rest (JSX, ESM, minification).
+   * Two-stage pipeline:
+   * 1. hermes-parser: parses Flow types + desugars Hermes match expressions
+   *    into standard JS (nested ternaries / if-else). Native, fast.
+   * 2. @babel/core transformFromAstSync: strips Flow type annotations from
+   *    the already-parsed AST. Minimal Babel — no preset-env, no polyfills.
+   *
+   * This handles ALL Hermes-specific syntax (match expressions with
+   * destructuring, binding, union patterns) at compile time, so upstream
+   * can keep writing Hermes match and it still builds.
    */
-  const babelOpts = {
-    plugins: [
-      'babel-plugin-syntax-hermes-parser',
-      '@babel/plugin-transform-flow-strip-types',
-    ],
-    // Don't load babel.config.cjs — we only want type stripping
-    configFile: false,
-    babelrc: false,
-  };
-
   return {
     name: 'flow-strip',
     setup(build) {
@@ -590,10 +587,21 @@ function flowStripPlugin() {
         const source = await Bun.file(args.path).text();
 
         try {
-          const result = transformSync(source, {
-            ...babelOpts,
+          // Stage 1: hermes-parser — parse Flow + desugar match expressions
+          const ast = hermesParse(source, {
+            babel: true,
+            flow: 'all',
+            sourceFilename: args.path,
+          });
+
+          // Stage 2: Babel — strip Flow type annotations from parsed AST
+          const result = transformFromAstSync(ast, source, {
+            plugins: ['@babel/plugin-transform-flow-strip-types'],
+            configFile: false,
+            babelrc: false,
             filename: args.path,
           });
+
           if (result && result.code) {
             return {
               contents: result.code,
@@ -601,7 +609,7 @@ function flowStripPlugin() {
             };
           }
         } catch (err) {
-          // If Babel fails, let Bun try to parse it natively
+          // If pipeline fails, let Bun try to parse natively
           return undefined;
         }
         return undefined;
