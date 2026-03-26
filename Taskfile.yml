@@ -160,6 +160,19 @@ tasks:
         echo "Running test matching: {{.CLI_ARGS}}"
         {{.PROVE_V}} t/tests.t :: --tests '{{.CLI_ARGS}}'
 
+  test:coverage:
+    desc: "Perl code coverage via Devel::Cover (slow — generates HTML report)"
+    cmds:
+      - |
+        echo "Running Perl tests with Devel::Cover..."
+        echo "(This is significantly slower than regular tests)"
+        rm -rf cover_db cover_html
+        HARNESS_PERL_SWITCHES="-MDevel::Cover=-db,cover_db,-ignore,^t/,-ignore,/carton-local/" \
+            {{.PROVE}} t/tests.t || true
+        echo "Generating HTML report..."
+        cover -report html -outputdir cover_html cover_db
+        echo "  Coverage report: cover_html/coverage.html"
+
   test:all:
     desc: "Full CI-equivalent test suite (Perl + pgTAP + JS)"
     cmds:

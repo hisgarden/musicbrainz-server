@@ -1,0 +1,46 @@
+name: Perl Coverage
+
+on:
+  # Manual trigger only — coverage runs are slow (~30-60 min)
+  workflow_dispatch:
+  # Also run weekly on master
+  schedule:
+    - cron: '0 6 * * 1'  # Monday 6am UTC
+
+env:
+  TESTS_IMAGE_TAG: v-2026-03-24.1
+
+jobs:
+  perl-coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: mbs_checkout
+
+      - name: Restore musicbrainz-tests image from cache
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/musicbrainz-tests.tar
+          key: musicbrainz-tests-image-${{ env.TESTS_IMAGE_TAG }}
+
+      - name: Load musicbrainz-tests image from .tar file
+        run: docker load -i /tmp/musicbrainz-tests.tar
+
+      - name: Run tests with Devel::Cover
+        run: |
+          CONTAINER_NAME=mbtest-perl-coverage
+
+          ./mbs_checkout/docker/musicbrainz-tests/run_tests_container.sh "$CONTAINER_NAME" "${{ env.TESTS_IMAGE_TAG }}"
+
+          docker exec "$CONTAINER_NAME" ./docker/musicbrainz-tests/initialize_tests_image.sh
+          docker exec "$CONTAINER_NAME" ./docker/musicbrainz-tests/run_perl_coverage.sh
+
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: perl-coverage-report
+          path: cover_html
+          retention-days: 30
