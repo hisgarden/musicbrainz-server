@@ -17,12 +17,21 @@
 # CSS to build into the image, and then remove the useless server JS files
 # which contain sample configuration.
 
+# Cache bust: 2026-03-26
 cp lib/DBDefs.pm.sample lib/DBDefs.pm
 
-BROWSER_TARGET=legacy \
-    carton exec -- ./script/compile_resources.sh
-BROWSER_TARGET=production \
-    carton exec -- ./script/compile_resources.sh
+if command -v bun > /dev/null 2>&1; then
+    # Use Bun bundler (fast path — ~2s vs ~60s webpack)
+    # NODE_ENV must not be 'production' during build — @babel/core is needed
+    # for Flow type stripping. Set it back after build.
+    NODE_ENV=development bun bun-build.mjs client server
+else
+    # Fallback to webpack if Bun is not available
+    BROWSER_TARGET=legacy \
+        carton exec -- ./script/compile_resources.sh
+    BROWSER_TARGET=production \
+        carton exec -- ./script/compile_resources.sh
+fi
 
 rm -f \
     lib/DBDefs.pm \

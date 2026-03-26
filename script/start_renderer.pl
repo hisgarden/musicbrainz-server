@@ -9,6 +9,14 @@ use POSIX qw( setsid );
 use Getopt::Long;
 use DBDefs;
 
+sub _find_runtime {
+    # Prefer Bun over Node for the server-side renderer
+    for my $dir (split /:/, $ENV{PATH}) {
+        return 'bun' if -x "$dir/bun";
+    }
+    return 'node';
+}
+
 my $daemonize = 0;
 my $socket = DBDefs->RENDERER_SOCKET;
 my $workers;
@@ -51,15 +59,23 @@ if ($child) {
         die "$server_build not found. (Did you run ./script/compile_resources.sh?)";
     }
 
+    # Prefer Bun over Node for running the server bundle
+    my $runtime = _find_runtime();
+
     if (DBDefs->DEVELOPMENT_SERVER) {
         $ENV{RENDERER_SOCKET} = $socket;
 
-        exec 'node_modules/.bin/nodemon',
-            '--watch', $server_build,
-            '--signal', 'SIGTERM',
-            '--delay', '500ms',
-            '--exec', 'node',
-            $server_build;
+        if ($runtime eq 'bun') {
+            # Bun has built-in --watch
+            exec 'bun', '--watch', $server_build;
+        } else {
+            exec 'node_modules/.bin/nodemon',
+                '--watch', $server_build,
+                '--signal', 'SIGTERM',
+                '--delay', '500ms',
+                '--exec', 'node',
+                $server_build;
+        }
     } else {
         eval('use Server::Starter;');
         if ($EVAL_ERROR) {
@@ -68,6 +84,6 @@ if ($child) {
                 'in production environments.',
             );
         }
-        exec 'start_server', '--path', $socket, 'node', $server_build;
+        exec 'start_server', '--path', $socket, $runtime, $server_build;
     }
 }

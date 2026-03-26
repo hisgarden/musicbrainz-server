@@ -52,14 +52,16 @@ python3-minimal
 m4_define(
     `install_javascript',
     `m4_dnl
-copy_mb(``package.json yarn.lock .yarnrc.yml ./'')
+copy_mb(``package.json yarn.lock .yarnrc.yml bun.lock ./'')
 run_with_apt_cache \
     --mount=type=bind,source=docker/nodesource_pubkey.txt,target=/etc/apt/keyrings/nodesource.asc \
     echo "deb [signed-by=/etc/apt/keyrings/nodesource.asc] https://deb.nodesource.com/node_20.x nodistro main" | tee /etc/apt/sources.list.d/nodesource.list && \
-    apt_install(`git nodejs python3-minimal') && \
+    apt_install(`git nodejs python3-minimal curl unzip') && \
     rm -f /etc/apt/sources.list.d/nodesource.list && \
-    corepack enable && \
-    sudo_mb(``yarn'')
+    curl -fsSL https://bun.sh/install | BUN_INSTALL=/usr/local bash && \
+    cd MBS_ROOT && \
+    bun install && \
+    chown -R musicbrainz:musicbrainz node_modules
 copy_mb(``babel.config.cjs ./'')')
 
 m4_define(
@@ -71,6 +73,7 @@ copy_mb(``docker/scripts/compile_resources_for_image.sh docker/scripts/'')
 copy_mb(``root/ root/'')
 copy_mb(``script/compile_resources.sh script/dbdefs_to_js.pl script/start_renderer.pl script/xgettext.mjs script/'')
 copy_mb(``webpack/ webpack/'')
+copy_mb(``bun-build.mjs bunfig.toml ./'')
 
 ENV NODE_ENV production
 RUN sudo_mb(``./docker/scripts/compile_resources_for_image.sh'')
