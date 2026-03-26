@@ -136,13 +136,15 @@ tasks:
         {{.PROVE_V}} --source pgTAP t/pgtap/* t/pgtap/unused-tags/*
 
   test:js:
-    desc: JavaScript unit tests (tape via headless Chrome)
+    desc: JavaScript tests (bun test + browser tape tests)
     cmds:
       - |
-        echo "Compiling JS test resources..."
-        NO_YARN=1 script/compile_resources.sh tests
-        echo "Running JS tests..."
-        node t/web.js
+        echo "Running bun tests (t/bun/)..."
+        bun test
+        echo ""
+        echo "Running browser tests (tape via headless Chrome)..."
+        echo "  (requires: NO_DEPS_INSTALL=1 script/compile_resources.sh tests)"
+        echo "  (then: node t/web.js)"
 
   test:selenium:
     desc: Selenium browser tests (requires Chrome + test DB)
