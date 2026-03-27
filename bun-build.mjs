@@ -398,7 +398,7 @@ async function buildServer() {
   const result = await Bun.build({
     entrypoints: [path.resolve(ROOT_DIR, 'server.mjs')],
     outdir: BUILD_DIR,
-    target: 'bun',
+    target: 'node',
     format: 'esm',
     splitting: false,
     sourcemap: 'none',

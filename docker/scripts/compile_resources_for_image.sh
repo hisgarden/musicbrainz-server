@@ -20,18 +20,12 @@
 # Cache bust: 2026-03-26
 cp lib/DBDefs.pm.sample lib/DBDefs.pm
 
-if command -v bun > /dev/null 2>&1; then
-    # Use Bun bundler (fast path — ~2s vs ~60s webpack)
-    # NODE_ENV must not be 'production' during build — @babel/core is needed
-    # for Flow type stripping. Set it back after build.
-    NODE_ENV=development bun bun-build.mjs client server
-else
-    # Fallback to webpack if Bun is not available
-    BROWSER_TARGET=legacy \
-        carton exec -- ./script/compile_resources.sh
-    BROWSER_TARGET=production \
-        carton exec -- ./script/compile_resources.sh
-fi
+# Use webpack for Docker image builds — ensures rev-manifest.json format
+# matches what the webpack-built server.js SSR renderer expects.
+# Bun bundler is used for local dev (task build) where the manifest
+# format is self-consistent.
+BROWSER_TARGET=production \
+    carton exec -- ./script/compile_resources.sh
 
 rm -f \
     lib/DBDefs.pm \
