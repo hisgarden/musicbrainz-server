@@ -87,19 +87,16 @@ services:
       - musicbrainz-docker_backend
 
     # Startup command
+    # NOTE: No webpack recompile needed — server.js loads DBDefs from
+    # disk at runtime (externalized). Only dbdefs_to_js.pl generates the files.
     command: >
       bash -c '
         cd /home/musicbrainz/musicbrainz-server
         ln -sf /home/musicbrainz/musicbrainz-server /musicbrainz-server/.link 2>/dev/null || true
         mkdir -p /musicbrainz-server/.nyc_output 2>/dev/null || true
         carton exec -- ./script/dbdefs_to_js.pl
-        NO_DEPS_INSTALL=1 carton exec -- ./script/compile_resources.sh server
-        # Strip devDependencies after compile — removes vulnerable npm
-        # transitive deps (tar, cross-spawn, minimatch, etc.) from runtime
-        echo "Stripping devDependencies from node_modules..."
-        NODE_ENV=production bun install --production 2>/dev/null || npm prune --production 2>/dev/null || true
         RENDERER_WORKERS=4 carton exec -- start_server --path /tmp/musicbrainz-template-renderer.socket node root/static/build/server.js &
-        sleep 8
+        sleep 5
         exec carton exec -- start_server --port=5000 -- plackup -I lib -s Starlet -E deployment --max-workers 4 --pid /tmp/fcgi.pid
       '
 
