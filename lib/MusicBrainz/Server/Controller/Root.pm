@@ -287,6 +287,28 @@ sub begin : Private
 {
     my ($self, $c) = @_;
 
+    # Full-page cache for anonymous GET requests on mirror servers.
+    # Short-circuits before controller DB queries + SSR rendering.
+    # TTL: 5 min (content changes hourly via replication).
+    my $cache_ttl = $ENV{SSR_CACHE_TTL} // 300;
+    if ($cache_ttl > 0
+        && $c->req->method eq 'GET'
+        && !$c->user_exists
+        && $c->req->path !~ m{^(ws/|static/|favicon)}) {
+        my $cache_key = 'pagecache:' . md5_hex($c->req->uri);
+        my $cached = eval { $c->model('MB')->context->store->get($cache_key) };
+        if (defined $cached) {
+            $c->res->content_type('text/html; charset=utf-8');
+            $c->res->body($cached);
+            $c->res->headers->push_header('X-Page-Cache' => 'HIT');
+            $c->res->headers->push_header('Cache-Control' => 'no-transform');
+            $c->stash->{page_cache_bypass} = 1;
+            $c->detach;
+        }
+        $c->stash->{page_cache_key} = $cache_key;
+        $c->stash->{page_cache_ttl} = $cache_ttl;
+    }
+
     if ($c->user_exists && $c->user->is_spammer) {
         $c->detach('/user/logout');
     }
