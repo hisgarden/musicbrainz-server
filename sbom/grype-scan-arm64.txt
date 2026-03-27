@@ -1,0 +1,1020 @@
+NAME                           INSTALLED                     FIXED IN                      TYPE    VULNERABILITY        SEVERITY    EPSS           RISK          
+libnghttp2-14                  1.43.0-1build3                1.43.0-1ubuntu0.1             deb     CVE-2023-44487       High        94.5% (99th)   78.8   (kev)  
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-44487       High        94.5% (99th)   78.8   (kev)  
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.4               deb     CVE-2023-4911        High        52.6% (97th)   78.8   (kev)  
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.4               deb     CVE-2023-4911        High        52.6% (97th)   78.8   (kev)  
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.8              deb     CVE-2023-0286        High        88.5% (99th)   66.4          
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.7              deb     CVE-2022-3602        High        83.2% (99th)   62.4          
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.7               deb     CVE-2024-2961        Medium      92.6% (99th)   46.3          
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.7               deb     CVE-2024-2961        Medium      92.6% (99th)   46.3          
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.10             deb     CVE-2023-2650        Medium      92.0% (99th)   46.0          
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.10           deb     CVE-2024-6387        High        57.6% (98th)   43.2          
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.10           deb     CVE-2024-6387        High        57.6% (98th)   43.2          
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.10           deb     CVE-2024-6387        High        57.6% (98th)   43.2          
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-27983       Medium      76.3% (98th)   38.1          
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.3            deb     CVE-2023-38408       Medium      69.2% (98th)   34.6          
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.3            deb     CVE-2023-38408       Medium      69.2% (98th)   34.6          
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.3            deb     CVE-2023-38408       Medium      69.2% (98th)   34.6          
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.2        deb     CVE-2023-48795       Medium      65.4% (98th)   32.7          
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.5            deb     CVE-2023-48795       Medium      65.4% (98th)   32.7          
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.5            deb     CVE-2023-48795       Medium      65.4% (98th)   32.7          
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.5            deb     CVE-2023-48795       Medium      65.4% (98th)   32.7          
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.11           deb     CVE-2025-26465       Medium      60.0% (98th)   30.0          
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.11           deb     CVE-2025-26465       Medium      60.0% (98th)   30.0          
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.11           deb     CVE-2025-26465       Medium      60.0% (98th)   30.0          
+libsqlite3-0                   3.37.2-2                      3.37.2-2ubuntu0.1             deb     CVE-2022-35737       Medium      51.9% (97th)   26.0          
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.14            deb     CVE-2023-38545       High        26.7% (96th)   20.1          
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.7              deb     CVE-2022-3786        High        20.6% (95th)   15.5          
+libnghttp2-14                  1.43.0-1build3                1.43.0-1ubuntu0.2             deb     CVE-2024-28182       Medium      25.0% (96th)   12.5          
+libgssapi-krb5-2               1.19.2-2                      1.19.2-2ubuntu0.5             deb     CVE-2024-3596        Medium      23.8% (95th)   11.9          
+libk5crypto3                   1.19.2-2                      1.19.2-2ubuntu0.5             deb     CVE-2024-3596        Medium      23.8% (95th)   11.9          
+libkrb5-3                      1.19.2-2                      1.19.2-2ubuntu0.5             deb     CVE-2024-3596        Medium      23.8% (95th)   11.9          
+libkrb5support0                1.19.2-2                      1.19.2-2ubuntu0.5             deb     CVE-2024-3596        Medium      23.8% (95th)   11.9          
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.6            deb     CVE-2023-51385       Medium      16.5% (94th)   8.3           
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.6            deb     CVE-2023-51385       Medium      16.5% (94th)   8.3           
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.6            deb     CVE-2023-51385       Medium      16.5% (94th)   8.3           
+bsdutils                       1:2.37.2-4ubuntu3             2.37.2-4ubuntu3.4             deb     CVE-2024-28085       Medium      10.4% (93rd)   5.2           
+libblkid1                      2.37.2-4ubuntu3               2.37.2-4ubuntu3.4             deb     CVE-2024-28085       Medium      10.4% (93rd)   5.2           
+libmount1                      2.37.2-4ubuntu3               2.37.2-4ubuntu3.4             deb     CVE-2024-28085       Medium      10.4% (93rd)   5.2           
+libsmartcols1                  2.37.2-4ubuntu3               2.37.2-4ubuntu3.4             deb     CVE-2024-28085       Medium      10.4% (93rd)   5.2           
+libuuid1                       2.37.2-4ubuntu3               2.37.2-4ubuntu3.4             deb     CVE-2024-28085       Medium      10.4% (93rd)   5.2           
+mount                          2.37.2-4ubuntu3               2.37.2-4ubuntu3.4             deb     CVE-2024-28085       Medium      10.4% (93rd)   5.2           
+util-linux                     2.37.2-4ubuntu3               2.37.2-4ubuntu3.4             deb     CVE-2024-28085       Medium      10.4% (93rd)   5.2           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.7              deb     CVE-2022-3358        Low         17.3% (94th)   5.2           
+libgssapi-krb5-2               1.19.2-2                      1.19.2-2ubuntu0.1             deb     CVE-2022-42898       Medium      8.9% (92nd)    4.4           
+libk5crypto3                   1.19.2-2                      1.19.2-2ubuntu0.1             deb     CVE-2022-42898       Medium      8.9% (92nd)    4.4           
+libkrb5-3                      1.19.2-2                      1.19.2-2ubuntu0.1             deb     CVE-2022-42898       Medium      8.9% (92nd)    4.4           
+libkrb5support0                1.19.2-2                      1.19.2-2ubuntu0.1             deb     CVE-2022-42898       Medium      8.9% (92nd)    4.4           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-6119        Medium      5.7% (90th)    2.8           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.18             deb     CVE-2024-6119        Medium      5.7% (90th)    2.8           
+python3-pkg-resources          59.6.0-1.2                    59.6.0-1.2ubuntu0.22.04.2     deb     CVE-2024-6345        Medium      5.6% (90th)    2.8           
+syslog-ng-core                 3.35.1-1                                                    deb     CVE-2022-38725       Medium      4.9% (89th)    2.5           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-5363        Medium      4.7% (89th)    2.4           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.12             deb     CVE-2023-5363        Medium      4.7% (89th)    2.4           
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.2              deb     CVE-2023-0361        Medium      3.6% (87th)    1.8           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-5535        Low         5.2% (89th)    1.6           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.17             deb     CVE-2024-5535        Low         5.2% (89th)    1.6           
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.4             deb     CVE-2024-52533       Medium      3.1% (86th)    1.5           
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.4             deb     CVE-2024-52533       Medium      3.1% (86th)    1.5           
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.4             deb     CVE-2024-52533       Medium      3.1% (86th)    1.5           
+login                          1:4.8.1-2ubuntu2                                            deb     CVE-2024-56433       Low         4.5% (89th)    1.4           
+passwd                         1:4.8.1-2ubuntu2                                            deb     CVE-2024-56433       Low         4.5% (89th)    1.4           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-2511        Low         4.5% (89th)    1.3           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.17             deb     CVE-2024-2511        Low         4.5% (89th)    1.3           
+libgssapi-krb5-2               1.19.2-2                      1.19.2-2ubuntu0.4             deb     CVE-2024-37371       Medium      2.6% (85th)    1.3           
+libk5crypto3                   1.19.2-2                      1.19.2-2ubuntu0.4             deb     CVE-2024-37371       Medium      2.6% (85th)    1.3           
+libkrb5-3                      1.19.2-2                      1.19.2-2ubuntu0.4             deb     CVE-2024-37371       Medium      2.6% (85th)    1.3           
+libkrb5support0                1.19.2-2                      1.19.2-2ubuntu0.4             deb     CVE-2024-37371       Medium      2.6% (85th)    1.3           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.6             deb     CVE-2022-32221       Medium      2.6% (85th)    1.3           
+trim-newlines                  1.0.0                         3.0.1                         npm     GHSA-7p7h-4mm5-852v  High        1.4% (80th)    1.0           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.16            deb     CVE-2024-2398        Medium      2.0% (83rd)    1.0           
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.5              deb     CVE-2024-28834       Medium      1.7% (82nd)    0.9           
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.6              deb     CVE-2024-12243       Medium      1.7% (82nd)    0.8           
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.4              deb     CVE-2024-0567        Medium      1.6% (81st)    0.8           
+libksba8                       1.6.0-2build1                 1.6.0-2ubuntu0.2              deb     CVE-2022-47629       Medium      1.5% (81st)    0.8           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-6129        Low         2.5% (85th)    0.8           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.14             deb     CVE-2023-6129        Low         2.5% (85th)    0.8           
+python3-cryptography           3.4.8-1ubuntu2                3.4.8-1ubuntu2.1              deb     CVE-2023-49083       Medium      1.3% (79th)    0.6           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-46809       Medium      1.2% (79th)    0.6           
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.1        deb     CVE-2023-1667        Medium      1.2% (79th)    0.6           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2022-40735       Medium      1.2% (78th)    0.6           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.16             deb     CVE-2022-40735       Medium      1.2% (78th)    0.6           
+python3-httplib2               0.20.2-2                                                    deb     CVE-2021-21240       Low         1.9% (83rd)    0.6           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0572        Medium      1.1% (78th)    0.6           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0572        Medium      1.1% (78th)    0.6           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0572        Medium      1.1% (78th)    0.6           
+libcap2                        1:2.44-1build3                1:2.44-1ubuntu0.22.04.1       deb     CVE-2023-2603        Medium      1.1% (78th)    0.6           
+libcap2-bin                    1:2.44-1build3                1:2.44-1ubuntu0.22.04.1       deb     CVE-2023-2603        Medium      1.1% (78th)    0.6           
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.5               deb     CVE-2023-4806        Low         1.9% (83rd)    0.6           
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.5               deb     CVE-2023-4806        Low         1.9% (83rd)    0.6           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.8              deb     CVE-2023-0216        Medium      1.1% (78th)    0.6           
+libgssapi-krb5-2               1.19.2-2                      1.19.2-2ubuntu0.3             deb     CVE-2023-36054       Medium      1.1% (78th)    0.6           
+libk5crypto3                   1.19.2-2                      1.19.2-2ubuntu0.3             deb     CVE-2023-36054       Medium      1.1% (78th)    0.6           
+libkrb5-3                      1.19.2-2                      1.19.2-2ubuntu0.3             deb     CVE-2023-36054       Medium      1.1% (78th)    0.6           
+libkrb5support0                1.19.2-2                      1.19.2-2ubuntu0.3             deb     CVE-2023-36054       Medium      1.1% (78th)    0.6           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2183        Medium      1.1% (77th)    0.5           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2183        Medium      1.1% (77th)    0.5           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2183        Medium      1.1% (77th)    0.5           
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.4              deb     CVE-2024-0553        Medium      1.0% (77th)    0.5           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.8              deb     CVE-2023-0401        Medium      1.0% (76th)    0.5           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0629        Medium      1.0% (76th)    0.5           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0629        Medium      1.0% (76th)    0.5           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0629        Medium      1.0% (76th)    0.5           
+libldap-2.5-0                  2.5.13+dfsg-0ubuntu0.22.04.1  2.5.16+dfsg-0ubuntu0.22.04.2  deb     CVE-2023-2953        Low         1.5% (81st)    0.5           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.17            deb     CVE-2024-7264        Medium      0.9% (75th)    0.4           
+python3-cryptography           3.4.8-1ubuntu2                3.4.8-1ubuntu2.2              deb     CVE-2023-50782       Medium      0.9% (74th)    0.4           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2182        Medium      0.8% (74th)    0.4           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2182        Medium      0.8% (74th)    0.4           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2182        Medium      0.8% (74th)    0.4           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1942        Medium      0.8% (74th)    0.4           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1942        Medium      0.8% (74th)    0.4           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1942        Medium      0.8% (74th)    0.4           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-15467       Medium      0.8% (74th)    0.4           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.21             deb     CVE-2025-15467       Medium      0.8% (74th)    0.4           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2019-1563        Low         1.3% (79th)    0.4           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.8              deb     CVE-2022-4203        Medium      0.7% (72nd)    0.4           
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.5             deb     CVE-2025-4373        Medium      0.7% (72nd)    0.4           
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.5             deb     CVE-2025-4373        Medium      0.7% (72nd)    0.4           
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.5             deb     CVE-2025-4373        Medium      0.7% (72nd)    0.4           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-47153       Medium      0.7% (71st)    0.3           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.6             deb     CVE-2022-42915       Medium      0.6% (70th)    0.3           
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.8               deb     CVE-2024-33599       Medium      0.6% (69th)    0.3           
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.8               deb     CVE-2024-33599       Medium      0.6% (69th)    0.3           
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.3              deb     CVE-2023-5981        Medium      0.6% (68th)    0.3           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1629        Medium      0.6% (68th)    0.3           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1629        Medium      0.6% (68th)    0.3           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1629        Medium      0.6% (68th)    0.3           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.20            deb     CVE-2024-11053       Low         0.9% (76th)    0.3           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-3446        Low         0.9% (76th)    0.3           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.12             deb     CVE-2023-3446        Low         0.9% (76th)    0.3           
+libgssapi-krb5-2               1.19.2-2                      1.19.2-2ubuntu0.4             deb     CVE-2024-37370       Medium      0.6% (68th)    0.3           
+libk5crypto3                   1.19.2-2                      1.19.2-2ubuntu0.4             deb     CVE-2024-37370       Medium      0.6% (68th)    0.3           
+libkrb5-3                      1.19.2-2                      1.19.2-2ubuntu0.4             deb     CVE-2024-37370       Medium      0.6% (68th)    0.3           
+libkrb5support0                1.19.2-2                      1.19.2-2ubuntu0.4             deb     CVE-2024-37370       Medium      0.6% (68th)    0.3           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.8              deb     CVE-2023-0217        Medium      0.6% (67th)    0.3           
+less                           590-1build1                   590-1ubuntu0.22.04.2          deb     CVE-2022-48624       Medium      0.5% (67th)    0.3           
+python3-pkg-resources          59.6.0-1.2                    59.6.0-1.2ubuntu0.22.04.1     deb     CVE-2022-40897       Medium      0.5% (66th)    0.3           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1720        Medium      0.5% (66th)    0.3           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1720        Medium      0.5% (66th)    0.3           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1720        Medium      0.5% (66th)    0.3           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.8              deb     CVE-2023-0215        Medium      0.5% (66th)    0.3           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.18            deb     CVE-2024-8096        Medium      0.5% (66th)    0.3           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-0464        Low         0.9% (74th)    0.3           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.9              deb     CVE-2023-0464        Low         0.9% (74th)    0.3           
+syslog-ng-core                 3.35.1-1                                                    deb     CVE-2024-47619       Medium      0.5% (66th)    0.3           
+python3-pkg-resources          59.6.0-1.2                    59.6.0-1.2ubuntu0.22.04.3     deb     CVE-2025-47273       Medium      0.5% (65th)    0.2           
+python3-cryptography           3.4.8-1ubuntu2                3.4.8-1ubuntu2.1              deb     CVE-2023-23931       Low         0.8% (74th)    0.2           
+libtasn1-6                     4.18.0-4build1                4.18.0-4ubuntu0.1             deb     CVE-2024-12133       Medium      0.5% (64th)    0.2           
+libgcrypt20                    1.9.4-3ubuntu3                                              deb     CVE-2024-2236        Low         0.8% (73rd)    0.2           
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.8               deb     CVE-2024-33602       Medium      0.4% (63rd)    0.2           
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.8               deb     CVE-2024-33602       Medium      0.4% (63rd)    0.2           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.15            deb     CVE-2023-46218       Medium      0.4% (63rd)    0.2           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.19            deb     CVE-2024-9681        Low         0.7% (72nd)    0.2           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-22025       Medium      0.4% (62nd)    0.2           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0554        Medium      0.4% (60th)    0.2           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0685        Medium      0.4% (60th)    0.2           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0554        Medium      0.4% (60th)    0.2           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0685        Medium      0.4% (60th)    0.2           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0554        Medium      0.4% (60th)    0.2           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0685        Medium      0.4% (60th)    0.2           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-38552       Medium      0.4% (60th)    0.2           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-27982       Medium      0.4% (59th)    0.2           
+git                            1:2.34.1-1ubuntu1.17                                        deb     CVE-2024-52005       Medium      0.4% (59th)    0.2           
+git-man                        1:2.34.1-1ubuntu1.17                                        deb     CVE-2024-52005       Medium      0.4% (59th)    0.2           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-9143        Low         0.6% (70th)    0.2           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.19             deb     CVE-2024-9143        Low         0.6% (70th)    0.2           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-5678        Low         0.6% (70th)    0.2           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.14             deb     CVE-2023-5678        Low         0.6% (70th)    0.2           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.11            deb     CVE-2023-28322       Low         0.6% (70th)    0.2           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3705        Medium      0.4% (59th)    0.2           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3705        Medium      0.4% (59th)    0.2           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3705        Medium      0.4% (59th)    0.2           
+dbus                           1.12.20-2ubuntu4                                            deb     CVE-2023-34969       Low         0.6% (70th)    0.2           
+libdbus-1-3                    1.12.20-2ubuntu4                                            deb     CVE-2023-34969       Low         0.6% (70th)    0.2           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2021-23840       Low         0.6% (69th)    0.2           
+python3-oauthlib               3.2.0-1                       3.2.0-1ubuntu0.1              deb     CVE-2022-36087       Medium      0.4% (58th)    0.2           
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.3        deb     CVE-2023-6918        Medium      0.4% (58th)    0.2           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2845        Low         0.6% (69th)    0.2           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2845        Low         0.6% (69th)    0.2           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2845        Low         0.6% (69th)    0.2           
+less                           590-1build1                   590-1ubuntu0.22.04.3          deb     CVE-2024-32487       Medium      0.4% (57th)    0.2           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0729        Low         0.6% (69th)    0.2           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0729        Low         0.6% (69th)    0.2           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0729        Low         0.6% (69th)    0.2           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0128        Medium      0.3% (56th)    0.2           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0128        Medium      0.3% (56th)    0.2           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0128        Medium      0.3% (56th)    0.2           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-2000        Medium      0.3% (55th)    0.2           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-2000        Medium      0.3% (55th)    0.2           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-2000        Medium      0.3% (55th)    0.2           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.3         deb     CVE-2022-0417        Medium      0.3% (55th)    0.2           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.3         deb     CVE-2022-0417        Medium      0.3% (55th)    0.2           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.3         deb     CVE-2022-0417        Medium      0.3% (55th)    0.2           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-6237        Low         0.5% (67th)    0.2           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.14             deb     CVE-2023-6237        Low         0.5% (67th)    0.2           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0368        Medium      0.3% (52nd)    0.1           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0368        Medium      0.3% (52nd)    0.1           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0368        Medium      0.3% (52nd)    0.1           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1897        Low         0.5% (65th)    0.1           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1897        Low         0.5% (65th)    0.1           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1897        Low         0.5% (65th)    0.1           
+libgssapi-krb5-2               1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2025-24528       Medium      0.3% (51st)    0.1           
+libk5crypto3                   1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2025-24528       Medium      0.3% (51st)    0.1           
+libkrb5-3                      1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2025-24528       Medium      0.3% (51st)    0.1           
+libkrb5support0                1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2025-24528       Medium      0.3% (51st)    0.1           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-0465        Low         0.5% (63rd)    0.1           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.9              deb     CVE-2023-0465        Low         0.5% (63rd)    0.1           
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.13           deb     CVE-2025-32728       Medium      0.3% (50th)    0.1           
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.13           deb     CVE-2025-32728       Medium      0.3% (50th)    0.1           
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.13           deb     CVE-2025-32728       Medium      0.3% (50th)    0.1           
+libpcre2-8-0                   10.39-3build1                 10.39-3ubuntu0.1              deb     CVE-2022-1586        Low         0.5% (63rd)    0.1           
+libpam-systemd                 249.11-0ubuntu3.4                                           deb     CVE-2023-7008        Low         0.5% (63rd)    0.1           
+libsystemd0                    249.11-0ubuntu3.4                                           deb     CVE-2023-7008        Low         0.5% (63rd)    0.1           
+libudev1                       249.11-0ubuntu3.4                                           deb     CVE-2023-7008        Low         0.5% (63rd)    0.1           
+systemd                        249.11-0ubuntu3.4                                           deb     CVE-2023-7008        Low         0.5% (63rd)    0.1           
+systemd-sysv                   249.11-0ubuntu3.4                                           deb     CVE-2023-7008        Low         0.5% (63rd)    0.1           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0714        Medium      0.3% (50th)    0.1           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0714        Medium      0.3% (50th)    0.1           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0714        Medium      0.3% (50th)    0.1           
+libtasn1-6                     4.18.0-4build1                4.18.0-4ubuntu0.2             deb     CVE-2021-46848       Low         0.4% (63rd)    0.1           
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.8              deb     CVE-2022-4304        Medium      0.3% (49th)    0.1           
+wget                           1.21.2-2ubuntu1.1                                           deb     CVE-2024-10524       Low         0.4% (62nd)    0.1           
+libpython3.10-minimal          3.10.12-1~22.04.15                                          deb     CVE-2025-69534       Medium      0.2% (47th)    0.1           
+libpython3.10-stdlib           3.10.12-1~22.04.15                                          deb     CVE-2025-69534       Medium      0.2% (47th)    0.1           
+python3.10                     3.10.12-1~22.04.15                                          deb     CVE-2025-69534       Medium      0.2% (47th)    0.1           
+python3.10-minimal             3.10.12-1~22.04.15                                          deb     CVE-2025-69534       Medium      0.2% (47th)    0.1           
+libksba8                       1.6.0-2build1                 1.6.0-2ubuntu0.1              deb     CVE-2022-3515        High        0.2% (37th)    0.1           
+libdw1                         0.186-1build1                                               deb     CVE-2025-1352        Low         0.4% (60th)    0.1           
+libelf1                        0.186-1build1                                               deb     CVE-2025-1352        Low         0.4% (60th)    0.1           
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-3360        Low         0.4% (59th)    0.1           
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-3360        Low         0.4% (59th)    0.1           
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-3360        Low         0.4% (59th)    0.1           
+libgssapi-krb5-2               1.19.2-2                      1.19.2-2ubuntu0.7             deb     CVE-2025-3576        Medium      0.2% (45th)    0.1           
+libk5crypto3                   1.19.2-2                      1.19.2-2ubuntu0.7             deb     CVE-2025-3576        Medium      0.2% (45th)    0.1           
+libkrb5-3                      1.19.2-2                      1.19.2-2ubuntu0.7             deb     CVE-2025-3576        Medium      0.2% (45th)    0.1           
+libkrb5support0                1.19.2-2                      1.19.2-2ubuntu0.7             deb     CVE-2025-3576        Medium      0.2% (45th)    0.1           
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-14087       Medium      0.2% (45th)    0.1           
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-14087       Medium      0.2% (45th)    0.1           
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-14087       Medium      0.2% (45th)    0.1           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2021-44534       Medium      0.2% (45th)    0.1           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0158        Medium      0.2% (45th)    0.1           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0158        Medium      0.2% (45th)    0.1           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0158        Medium      0.2% (45th)    0.1           
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.1        deb     CVE-2023-2283        Medium      0.2% (45th)    0.1           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0156        Medium      0.2% (44th)    0.1           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0156        Medium      0.2% (44th)    0.1           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0156        Medium      0.2% (44th)    0.1           
+dbus                           1.12.20-2ubuntu4              1.12.20-2ubuntu4.1            deb     CVE-2022-42012       Medium      0.2% (44th)    0.1           
+libdbus-1-3                    1.12.20-2ubuntu4              1.12.20-2ubuntu4.1            deb     CVE-2022-42012       Medium      0.2% (44th)    0.1           
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.5            deb     CVE-2023-28531       Low         0.4% (58th)    0.1           
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.5            deb     CVE-2023-28531       Low         0.4% (58th)    0.1           
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.5            deb     CVE-2023-28531       Low         0.4% (58th)    0.1           
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-22018       Medium      0.2% (43rd)    0.1           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0408        Medium      0.2% (42nd)    0.1           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0408        Medium      0.2% (42nd)    0.1           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0408        Medium      0.2% (42nd)    0.1           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.23            deb     CVE-2025-0167        Low         0.3% (56th)    0.1           
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.7             deb     CVE-2022-43552       Medium      0.2% (42nd)    0.1           
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.8               deb     CVE-2024-33600       Medium      0.2% (42nd)    0.1           
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.8               deb     CVE-2024-33600       Medium      0.2% (42nd)    0.1           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0318        Medium      0.2% (42nd)    0.1           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0318        Medium      0.2% (42nd)    0.1           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0318        Medium      0.2% (42nd)    0.1           
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0213        Medium      0.2% (42nd)    0.1           
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0213        Medium      0.2% (42nd)    0.1           
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0213        Medium      0.2% (42nd)    0.1           
+libgstreamer1.0-0              1.20.3-0ubuntu1               1.20.3-0ubuntu1.1             deb     CVE-2024-47606       Medium      0.2% (41st)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-4292        Low         0.3% (55th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-4292        Low         0.3% (55th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-4292        Low         0.3% (55th)    < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2021-22930       Low         0.3% (55th)    < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-3817        Low         0.3% (54th)    < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.12             deb     CVE-2023-3817        Low         0.3% (54th)    < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.3             deb     CVE-2024-34397       Medium      0.2% (40th)    < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.3             deb     CVE-2024-34397       Medium      0.2% (40th)    < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.3             deb     CVE-2024-34397       Medium      0.2% (40th)    < 0.1         
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.5               deb     CVE-2023-4813        Low         0.3% (53rd)    < 0.1         
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.5               deb     CVE-2023-4813        Low         0.3% (53rd)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-0413        Medium      0.2% (39th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-0413        Medium      0.2% (39th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-0413        Medium      0.2% (39th)    < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32636       Medium      0.2% (39th)    < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32636       Medium      0.2% (39th)    < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32636       Medium      0.2% (39th)    < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.11            deb     CVE-2023-28321       Low         0.3% (52nd)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1968        Medium      0.2% (39th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1968        Medium      0.2% (39th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1968        Medium      0.2% (39th)    < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-69420       Low         0.3% (52nd)    < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.21             deb     CVE-2025-69420       Low         0.3% (52nd)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0319        Medium      0.2% (38th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0319        Medium      0.2% (38th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0319        Medium      0.2% (38th)    < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-23085       Medium      0.2% (37th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-2042        Medium      0.2% (37th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-2042        Medium      0.2% (37th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-2042        Medium      0.2% (37th)    < 0.1         
+knockout                       3.1.0                         3.5.0                         npm     GHSA-vcjj-xf2r-mwvc  Medium      0.1% (35th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0261        Medium      0.2% (37th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0261        Medium      0.2% (37th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0261        Medium      0.2% (37th)    < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-4741        Low         0.3% (49th)    < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.17             deb     CVE-2024-4741        Low         0.3% (49th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-4293        Low         0.3% (49th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-4293        Low         0.3% (49th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-4293        Low         0.3% (49th)    < 0.1         
+wget                           1.21.2-2ubuntu1.1                                           deb     CVE-2021-31879       Medium      0.2% (36th)    < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.14            deb     CVE-2023-38546       Low         0.3% (48th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1851        Medium      0.2% (35th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1851        Medium      0.2% (35th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1851        Medium      0.2% (35th)    < 0.1         
+libpcre2-8-0                   10.39-3build1                 10.39-3ubuntu0.1              deb     CVE-2022-1587        Low         0.3% (48th)    < 0.1         
+libpam-modules                 1.4.0-11ubuntu2               1.4.0-11ubuntu2.4             deb     CVE-2024-22365       Medium      0.1% (35th)    < 0.1         
+libpam-modules-bin             1.4.0-11ubuntu2               1.4.0-11ubuntu2.4             deb     CVE-2024-22365       Medium      0.1% (35th)    < 0.1         
+libpam-runtime                 1.4.0-11ubuntu2               1.4.0-11ubuntu2.4             deb     CVE-2024-22365       Medium      0.1% (35th)    < 0.1         
+libpam0g                       1.4.0-11ubuntu2               1.4.0-11ubuntu2.4             deb     CVE-2024-22365       Medium      0.1% (35th)    < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.8              deb     CVE-2022-4450        Medium      0.1% (35th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2129        Low         0.2% (46th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2129        Low         0.2% (46th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2129        Low         0.2% (46th)    < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-0727        Low         0.2% (46th)    < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.14             deb     CVE-2024-0727        Low         0.2% (46th)    < 0.1         
+dbus                           1.12.20-2ubuntu4              1.12.20-2ubuntu4.1            deb     CVE-2022-42011       Medium      0.1% (33rd)    < 0.1         
+libdbus-1-3                    1.12.20-2ubuntu4              1.12.20-2ubuntu4.1            deb     CVE-2022-42011       Medium      0.1% (33rd)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2124        Low         0.2% (45th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2124        Low         0.2% (45th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2124        Low         0.2% (45th)    < 0.1         
+libzstd1                       1.4.8+dfsg-3build1                                          deb     CVE-2022-4899        Low         0.2% (45th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2126        Low         0.2% (45th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2126        Low         0.2% (45th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2126        Low         0.2% (45th)    < 0.1         
+libjson-c5                     0.15-3~ubuntu1.22.04.1        0.15-3~ubuntu1.22.04.2        deb     CVE-2021-32292       Medium      0.1% (32nd)    < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2021-44532       Medium      0.1% (32nd)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48706       Medium      0.1% (32nd)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48706       Medium      0.1% (32nd)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48706       Medium      0.1% (32nd)    < 0.1         
+libsqlite3-0                   3.37.2-2                      3.37.2-2ubuntu0.3             deb     CVE-2023-7104        Medium      0.1% (32nd)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1674        Medium      0.1% (31st)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1674        Medium      0.1% (31st)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1674        Medium      0.1% (31st)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.18        deb     CVE-2024-41957       Medium      0.1% (31st)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.18        deb     CVE-2024-41957       Medium      0.1% (31st)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.18        deb     CVE-2024-41957       Medium      0.1% (31st)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0359        Medium      0.1% (31st)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0359        Medium      0.1% (31st)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0359        Medium      0.1% (31st)    < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.6             deb     CVE-2022-42916       Medium      0.1% (30th)    < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-29499       Medium      0.1% (30th)    < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-29499       Medium      0.1% (30th)    < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-29499       Medium      0.1% (30th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0361        Medium      0.1% (30th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0361        Medium      0.1% (30th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0361        Medium      0.1% (30th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2285        Low         0.2% (41st)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2285        Low         0.2% (41st)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2285        Low         0.2% (41st)    < 0.1         
+libpython3.10-minimal          3.10.12-1~22.04.15                                          deb     CVE-2026-3644        Medium      0.1% (29th)    < 0.1         
+libpython3.10-stdlib           3.10.12-1~22.04.15                                          deb     CVE-2026-3644        Medium      0.1% (29th)    < 0.1         
+python3.10                     3.10.12-1~22.04.15                                          deb     CVE-2026-3644        Medium      0.1% (29th)    < 0.1         
+python3.10-minimal             3.10.12-1~22.04.15                                          deb     CVE-2026-3644        Medium      0.1% (29th)    < 0.1         
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.4        deb     CVE-2025-5318        Medium      0.1% (29th)    < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.10            deb     CVE-2023-27533       Low         0.2% (40th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2862        Medium      0.1% (29th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2862        Medium      0.1% (29th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2862        Medium      0.1% (29th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2284        Low         0.2% (40th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2284        Low         0.2% (40th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2284        Low         0.2% (40th)    < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-2975        Low         0.2% (40th)    < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.12             deb     CVE-2023-2975        Low         0.2% (40th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2286        Low         0.2% (40th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2286        Low         0.2% (40th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2286        Low         0.2% (40th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0443        Low         0.2% (39th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0443        Low         0.2% (39th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0443        Low         0.2% (39th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.3         deb     CVE-2022-0392        Medium      0.1% (28th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.3         deb     CVE-2022-0392        Medium      0.1% (28th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.3         deb     CVE-2022-0392        Medium      0.1% (28th)    < 0.1         
+libdw1                         0.186-1build1                 0.186-1ubuntu0.1              deb     CVE-2025-1372        Medium      0.1% (28th)    < 0.1         
+libelf1                        0.186-1build1                 0.186-1ubuntu0.1              deb     CVE-2025-1372        Medium      0.1% (28th)    < 0.1         
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.8               deb     CVE-2024-33601       Medium      0.1% (28th)    < 0.1         
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.8               deb     CVE-2024-33601       Medium      0.1% (28th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.23        deb     CVE-2025-24014       Medium      0.1% (28th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.23        deb     CVE-2025-24014       Medium      0.1% (28th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.23        deb     CVE-2025-24014       Medium      0.1% (28th)    < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.9              deb     CVE-2022-3996        Low         0.2% (38th)    < 0.1         
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.7              deb     CVE-2025-32989       Medium      0.1% (27th)    < 0.1         
+less                           590-1build1                   590-1ubuntu0.22.04.1          deb     CVE-2022-46663       Medium      0.1% (27th)    < 0.1         
+cross-spawn                    7.0.3                         7.0.5                         npm     GHSA-3xgq-45jj-v275  High        < 0.1% (20th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3099        Medium      0.1% (27th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3099        Medium      0.1% (27th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3099        Medium      0.1% (27th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-2207        Medium      0.1% (27th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-2207        Medium      0.1% (27th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-2207        Medium      0.1% (27th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2304        Medium      0.1% (27th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2304        Medium      0.1% (27th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2304        Medium      0.1% (27th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.22        deb     CVE-2025-22134       Medium      0.1% (27th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.22        deb     CVE-2025-22134       Medium      0.1% (27th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.22        deb     CVE-2025-22134       Medium      0.1% (27th)    < 0.1         
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.7        deb     CVE-2026-3731        Medium      < 0.1% (27th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.16        deb     CVE-2024-22667       Low         0.2% (37th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.16        deb     CVE-2024-22667       Low         0.2% (37th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.16        deb     CVE-2024-22667       Low         0.2% (37th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0393        Medium      < 0.1% (27th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0393        Medium      < 0.1% (27th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0393        Medium      < 0.1% (27th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.18        deb     CVE-2024-43374       Medium      < 0.1% (26th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.18        deb     CVE-2024-43374       Medium      < 0.1% (26th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.18        deb     CVE-2024-43374       Medium      < 0.1% (26th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2175        Medium      < 0.1% (26th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2175        Medium      < 0.1% (26th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2175        Medium      < 0.1% (26th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-39333       Medium      < 0.1% (26th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2125        Low         0.2% (36th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2125        Low         0.2% (36th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2125        Low         0.2% (36th)    < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.8             deb     CVE-2023-23916       Medium      < 0.1% (25th)  < 0.1         
+libsqlite3-0                   3.37.2-2                      3.37.2-2ubuntu0.5             deb     CVE-2025-6965        Medium      < 0.1% (25th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1898        Low         0.2% (35th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1898        Low         0.2% (35th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1898        Low         0.2% (35th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0696        Low         0.2% (35th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0696        Low         0.2% (35th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0696        Low         0.2% (35th)    < 0.1         
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.4        deb     CVE-2025-5372        Medium      < 0.1% (25th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1927        Medium      < 0.1% (25th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1927        Medium      < 0.1% (25th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1927        Medium      < 0.1% (25th)  < 0.1         
+libapparmor1                   3.0.4-2ubuntu2.1              3.0.4-2ubuntu2.4              deb     CVE-2016-1585        Medium      < 0.1% (24th)  < 0.1         
+@octokit/request               5.6.3                         8.4.1                         npm     GHSA-rmvr-2pp2-xj38  Medium      < 0.1% (23rd)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2210        Low         0.1% (33rd)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2210        Low         0.1% (33rd)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2210        Low         0.1% (33rd)    < 0.1         
+libsqlite3-0                   3.37.2-2                      3.37.2-2ubuntu0.3             deb     CVE-2022-46908       Low         0.1% (33rd)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0407        Medium      < 0.1% (23rd)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0407        Medium      < 0.1% (23rd)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.9         deb     CVE-2022-0407        Medium      < 0.1% (23rd)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3324        Medium      < 0.1% (23rd)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3324        Medium      < 0.1% (23rd)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3324        Medium      < 0.1% (23rd)  < 0.1         
+libpolkit-agent-1-0            0.105-33                                                    deb     CVE-2016-2568        Low         0.1% (32nd)    < 0.1         
+libpolkit-gobject-1-0          0.105-33                                                    deb     CVE-2016-2568        Low         0.1% (32nd)    < 0.1         
+pkexec                         0.105-33                                                    deb     CVE-2016-2568        Low         0.1% (32nd)    < 0.1         
+policykit-1                    0.105-33                                                    deb     CVE-2016-2568        Low         0.1% (32nd)    < 0.1         
+polkitd                        0.105-33                                                    deb     CVE-2016-2568        Low         0.1% (32nd)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1735        Low         0.1% (32nd)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1735        Low         0.1% (32nd)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1735        Low         0.1% (32nd)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2206        Low         0.1% (32nd)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2206        Low         0.1% (32nd)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2206        Low         0.1% (32nd)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.19        deb     CVE-2024-43802       Medium      < 0.1% (22nd)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.19        deb     CVE-2024-43802       Medium      < 0.1% (22nd)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.19        deb     CVE-2024-43802       Medium      < 0.1% (22nd)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1886        Low         0.1% (31st)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1886        Low         0.1% (31st)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1886        Low         0.1% (31st)    < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.8             deb     CVE-2023-23914       Low         0.1% (31st)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2598        Low         0.1% (31st)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2598        Low         0.1% (31st)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2598        Low         0.1% (31st)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2264        Low         0.1% (31st)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2264        Low         0.1% (31st)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2264        Low         0.1% (31st)    < 0.1         
+dbus                           1.12.20-2ubuntu4              1.12.20-2ubuntu4.1            deb     CVE-2022-42010       Medium      < 0.1% (22nd)  < 0.1         
+libdbus-1-3                    1.12.20-2ubuntu4              1.12.20-2ubuntu4.1            deb     CVE-2022-42010       Medium      < 0.1% (22nd)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-0466        Negligible  0.7% (72nd)    < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.9              deb     CVE-2023-0466        Negligible  0.7% (72nd)    < 0.1         
+libdw1                         0.186-1build1                 0.186-1ubuntu0.1              deb     CVE-2025-1377        Medium      < 0.1% (22nd)  < 0.1         
+libelf1                        0.186-1build1                 0.186-1ubuntu0.1              deb     CVE-2025-1377        Medium      < 0.1% (22nd)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-59465       Medium      < 0.1% (22nd)  < 0.1         
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.9               deb     CVE-2025-0395        Medium      < 0.1% (22nd)  < 0.1         
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.9               deb     CVE-2025-0395        Medium      < 0.1% (22nd)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2231        Low         0.1% (30th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2231        Low         0.1% (30th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2231        Low         0.1% (30th)    < 0.1         
+@octokit/plugin-paginate-rest  2.21.3                        9.2.2                         npm     GHSA-h5c3-5r3r-rr8q  Medium      < 0.1% (20th)  < 0.1         
+@octokit/request-error         2.1.0                         5.1.1                         npm     GHSA-xx4v-prfh-6cgc  Medium      < 0.1% (20th)  < 0.1         
+ncurses-base                   6.3-2                         6.3-2ubuntu0.1                deb     CVE-2023-29491       Medium      < 0.1% (21st)  < 0.1         
+ncurses-bin                    6.3-2                         6.3-2ubuntu0.1                deb     CVE-2023-29491       Medium      < 0.1% (21st)  < 0.1         
+tar                            1.34+dfsg-1build3             1.34+dfsg-1ubuntu0.1.22.04.1  deb     CVE-2022-48303       Medium      < 0.1% (20th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2026-22796       Low         0.1% (29th)    < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.21             deb     CVE-2026-22796       Low         0.1% (29th)    < 0.1         
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.8              deb     CVE-2025-14831       Medium      < 0.1% (20th)  < 0.1         
+glob                           10.4.2                        10.5.0                        npm     GHSA-5j98-mcp5-4vw2  High        < 0.1% (13th)  < 0.1         
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.13              deb     CVE-2025-15281       Medium      < 0.1% (20th)  < 0.1         
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.13              deb     CVE-2025-15281       Medium      < 0.1% (20th)  < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.10            deb     CVE-2023-27535       Medium      < 0.1% (20th)  < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.8             deb     CVE-2026-0988        Medium      < 0.1% (20th)  < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.8             deb     CVE-2026-0988        Medium      < 0.1% (20th)  < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.8             deb     CVE-2026-0988        Medium      < 0.1% (20th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3235        Medium      < 0.1% (20th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3235        Medium      < 0.1% (20th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3235        Medium      < 0.1% (20th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4751        Medium      < 0.1% (19th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4751        Medium      < 0.1% (19th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4751        Medium      < 0.1% (19th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2982        Medium      < 0.1% (19th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2982        Medium      < 0.1% (19th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2982        Medium      < 0.1% (19th)  < 0.1         
+libsqlite3-0                   3.37.2-2                      3.37.2-2ubuntu0.4             deb     CVE-2025-29088       Medium      < 0.1% (19th)  < 0.1         
+libtasn1-6                     4.18.0-4build1                4.18.0-4ubuntu0.2             deb     CVE-2025-13151       Medium      < 0.1% (19th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-59464       Medium      < 0.1% (19th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3234        Medium      < 0.1% (18th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3234        Medium      < 0.1% (18th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3234        Medium      < 0.1% (18th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2289        Low         0.1% (27th)    < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2289        Low         0.1% (27th)    < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2289        Low         0.1% (27th)    < 0.1         
+tar                            1.34+dfsg-1build3                                           deb     CVE-2025-45582       Medium      < 0.1% (18th)  < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32665       Medium      < 0.1% (18th)  < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32665       Medium      < 0.1% (18th)  < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32665       Medium      < 0.1% (18th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2817        Medium      < 0.1% (18th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2817        Medium      < 0.1% (18th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2817        Medium      < 0.1% (18th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2257        Low         < 0.1% (27th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2257        Low         < 0.1% (27th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2257        Low         < 0.1% (27th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3037        Medium      < 0.1% (18th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3037        Medium      < 0.1% (18th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3037        Medium      < 0.1% (18th)  < 0.1         
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.5               deb     CVE-2023-5156        Medium      < 0.1% (18th)  < 0.1         
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.5               deb     CVE-2023-5156        Medium      < 0.1% (18th)  < 0.1         
+libncurses6                    6.3-2ubuntu0.1                                              deb     CVE-2025-69720       Medium      < 0.1% (17th)  < 0.1         
+libncursesw6                   6.3-2ubuntu0.1                                              deb     CVE-2025-69720       Medium      < 0.1% (17th)  < 0.1         
+libtinfo6                      6.3-2ubuntu0.1                                              deb     CVE-2025-69720       Medium      < 0.1% (17th)  < 0.1         
+ncurses-base                   6.3-2                                                       deb     CVE-2025-69720       Medium      < 0.1% (17th)  < 0.1         
+ncurses-bin                    6.3-2                                                       deb     CVE-2025-69720       Medium      < 0.1% (17th)  < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.9             deb     CVE-2026-1489        Medium      < 0.1% (17th)  < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.9             deb     CVE-2026-1489        Medium      < 0.1% (17th)  < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.9             deb     CVE-2026-1489        Medium      < 0.1% (17th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-5344        Medium      < 0.1% (17th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-5344        Medium      < 0.1% (17th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-5344        Medium      < 0.1% (17th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3256        Medium      < 0.1% (17th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3256        Medium      < 0.1% (17th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3256        Medium      < 0.1% (17th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4752        Medium      < 0.1% (17th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4752        Medium      < 0.1% (17th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4752        Medium      < 0.1% (17th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1796        Low         < 0.1% (26th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1796        Low         < 0.1% (26th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1796        Low         < 0.1% (26th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-4603        Low         < 0.1% (26th)  < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.17             deb     CVE-2024-4603        Low         < 0.1% (26th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2980        Medium      < 0.1% (17th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2980        Medium      < 0.1% (17th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2980        Medium      < 0.1% (17th)  < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.23            deb     CVE-2026-1965        Medium      < 0.1% (16th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-1170        Medium      < 0.1% (16th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-1170        Medium      < 0.1% (16th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-1170        Medium      < 0.1% (16th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2889        Medium      < 0.1% (16th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2889        Medium      < 0.1% (16th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2889        Medium      < 0.1% (16th)  < 0.1         
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.7              deb     CVE-2025-32990       Medium      < 0.1% (16th)  < 0.1         
+bash                           5.1-6ubuntu1                  5.1-6ubuntu1.1                deb     CVE-2022-3715        Medium      < 0.1% (16th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0351        Medium      < 0.1% (16th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0351        Medium      < 0.1% (16th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.7         deb     CVE-2022-0351        Medium      < 0.1% (16th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48231       Medium      < 0.1% (16th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48231       Medium      < 0.1% (16th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48231       Medium      < 0.1% (16th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2946        Medium      < 0.1% (15th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2946        Medium      < 0.1% (15th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2946        Medium      < 0.1% (15th)  < 0.1         
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.3        deb     CVE-2023-6004        Medium      < 0.1% (15th)  < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-14512       Medium      < 0.1% (15th)  < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-14512       Medium      < 0.1% (15th)  < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-14512       Medium      < 0.1% (15th)  < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.22            deb     CVE-2025-15224       Low         < 0.1% (24th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3591        Low         < 0.1% (24th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3591        Low         < 0.1% (24th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3591        Low         < 0.1% (24th)  < 0.1         
+libgssapi-krb5-2               1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2024-26461       Low         < 0.1% (24th)  < 0.1         
+libk5crypto3                   1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2024-26461       Low         < 0.1% (24th)  < 0.1         
+libkrb5-3                      1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2024-26461       Low         < 0.1% (24th)  < 0.1         
+libkrb5support0                1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2024-26461       Low         < 0.1% (24th)  < 0.1         
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.7              deb     CVE-2025-6395        Medium      < 0.1% (15th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1                                       deb     CVE-2026-33412       Medium      < 0.1% (15th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1                                       deb     CVE-2026-33412       Medium      < 0.1% (15th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1                                       deb     CVE-2026-33412       Medium      < 0.1% (15th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2022-47024       Medium      < 0.1% (14th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2022-47024       Medium      < 0.1% (14th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2022-47024       Medium      < 0.1% (14th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3016        Medium      < 0.1% (14th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3016        Medium      < 0.1% (14th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3016        Medium      < 0.1% (14th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.24        deb     CVE-2025-26603       Medium      < 0.1% (14th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.24        deb     CVE-2025-26603       Medium      < 0.1% (14th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.24        deb     CVE-2025-26603       Medium      < 0.1% (14th)  < 0.1         
+dpkg                           1.21.1ubuntu2.1               1.21.1ubuntu2.6               deb     CVE-2025-6297        Low         < 0.1% (22nd)  < 0.1         
+coreutils                      8.32-4.1ubuntu1                                             deb     CVE-2016-2781        Low         < 0.1% (22nd)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3134        Medium      < 0.1% (13th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3134        Medium      < 0.1% (13th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3134        Medium      < 0.1% (13th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2024-13176       Low         < 0.1% (22nd)  < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.19             deb     CVE-2024-13176       Low         < 0.1% (22nd)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2208        Low         < 0.1% (22nd)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2208        Low         < 0.1% (22nd)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2208        Low         < 0.1% (22nd)  < 0.1         
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.6            deb     CVE-2023-51384       Medium      < 0.1% (13th)  < 0.1         
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.6            deb     CVE-2023-51384       Medium      < 0.1% (13th)  < 0.1         
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.6            deb     CVE-2023-51384       Medium      < 0.1% (13th)  < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32643       Medium      < 0.1% (13th)  < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32643       Medium      < 0.1% (13th)  < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32643       Medium      < 0.1% (13th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2345        Medium      < 0.1% (13th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2345        Medium      < 0.1% (13th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2345        Medium      < 0.1% (13th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2344        Medium      < 0.1% (13th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2344        Medium      < 0.1% (13th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2344        Medium      < 0.1% (13th)  < 0.1         
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.10              deb     CVE-2025-4802        Medium      < 0.1% (13th)  < 0.1         
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.10              deb     CVE-2025-4802        Medium      < 0.1% (13th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2580        Medium      < 0.1% (13th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2580        Medium      < 0.1% (13th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2580        Medium      < 0.1% (13th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2026-21637       Medium      < 0.1% (12th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2522        Medium      < 0.1% (12th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2522        Medium      < 0.1% (12th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2522        Medium      < 0.1% (12th)  < 0.1         
+libexpat1                      2.4.7-1ubuntu0.7                                            deb     CVE-2026-4739        Medium      < 0.1% (12th)  < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.7             deb     CVE-2022-43551       Medium      < 0.1% (12th)  < 0.1         
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.7              deb     CVE-2025-32988       Medium      < 0.1% (12th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0433        Medium      < 0.1% (12th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0433        Medium      < 0.1% (12th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0433        Medium      < 0.1% (12th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.21        deb     CVE-2024-47814       Low         < 0.1% (21st)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.21        deb     CVE-2024-47814       Low         < 0.1% (21st)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.21        deb     CVE-2024-47814       Low         < 0.1% (21st)  < 0.1         
+libexpat1                      2.4.7-1ubuntu0.7                                            deb     CVE-2025-59375       Medium      < 0.1% (12th)  < 0.1         
+libdw1                         0.186-1build1                                               deb     CVE-2025-1376        Low         < 0.1% (20th)  < 0.1         
+libelf1                        0.186-1build1                                               deb     CVE-2025-1376        Low         < 0.1% (20th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48235       Low         < 0.1% (20th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48235       Low         < 0.1% (20th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48235       Low         < 0.1% (20th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0049        Medium      < 0.1% (11th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0049        Medium      < 0.1% (11th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0049        Medium      < 0.1% (11th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2571        Medium      < 0.1% (11th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2571        Medium      < 0.1% (11th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2571        Medium      < 0.1% (11th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-1175        Medium      < 0.1% (11th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-1175        Medium      < 0.1% (11th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-1175        Medium      < 0.1% (11th)  < 0.1         
+tar                            1.34+dfsg-1build3             1.34+dfsg-1ubuntu0.1.22.04.2  deb     CVE-2023-39804       Medium      < 0.1% (11th)  < 0.1         
+rsync                          3.2.7-0ubuntu0.22.04.4                                      deb     CVE-2025-10158       Low         < 0.1% (20th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-66199       Low         < 0.1% (19th)  < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.10            deb     CVE-2023-27534       Low         < 0.1% (19th)  < 0.1         
+libpython3.10-minimal          3.10.12-1~22.04.15                                          deb     CVE-2026-1299        Medium      < 0.1% (11th)  < 0.1         
+libpython3.10-stdlib           3.10.12-1~22.04.15                                          deb     CVE-2026-1299        Medium      < 0.1% (11th)  < 0.1         
+python3.10                     3.10.12-1~22.04.15                                          deb     CVE-2026-1299        Medium      < 0.1% (11th)  < 0.1         
+python3.10-minimal             3.10.12-1~22.04.15                                          deb     CVE-2026-1299        Medium      < 0.1% (11th)  < 0.1         
+coreutils                      8.32-4.1ubuntu1                                             deb     CVE-2025-5278        Low         < 0.1% (19th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3520        Low         < 0.1% (19th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3520        Low         < 0.1% (19th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3520        Low         < 0.1% (19th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-1264        Medium      < 0.1% (10th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-1264        Medium      < 0.1% (10th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-1264        Medium      < 0.1% (10th)  < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32611       Medium      < 0.1% (10th)  < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32611       Medium      < 0.1% (10th)  < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-32611       Medium      < 0.1% (10th)  < 0.1         
+libpam-systemd                 249.11-0ubuntu3.4             249.11-0ubuntu3.16            deb     CVE-2025-4598        Medium      < 0.1% (10th)  < 0.1         
+libsystemd0                    249.11-0ubuntu3.4             249.11-0ubuntu3.16            deb     CVE-2025-4598        Medium      < 0.1% (10th)  < 0.1         
+libudev1                       249.11-0ubuntu3.4             249.11-0ubuntu3.16            deb     CVE-2025-4598        Medium      < 0.1% (10th)  < 0.1         
+systemd                        249.11-0ubuntu3.4             249.11-0ubuntu3.16            deb     CVE-2025-4598        Medium      < 0.1% (10th)  < 0.1         
+systemd-sysv                   249.11-0ubuntu3.4             249.11-0ubuntu3.16            deb     CVE-2025-4598        Medium      < 0.1% (10th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2819        Medium      < 0.1% (10th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2819        Medium      < 0.1% (10th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2819        Medium      < 0.1% (10th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4734        Medium      < 0.1% (10th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4734        Medium      < 0.1% (10th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4734        Medium      < 0.1% (10th)  < 0.1         
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.5              deb     CVE-2024-28835       Medium      < 0.1% (10th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4733        Medium      < 0.1% (10th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4733        Medium      < 0.1% (10th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4733        Medium      < 0.1% (10th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4750        Medium      < 0.1% (10th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4750        Medium      < 0.1% (10th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4750        Medium      < 0.1% (10th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3297        Low         < 0.1% (18th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3297        Low         < 0.1% (18th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3297        Low         < 0.1% (18th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-69419       Low         < 0.1% (18th)  < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.21             deb     CVE-2025-69419       Low         < 0.1% (18th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2287        Low         < 0.1% (18th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2287        Low         < 0.1% (18th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.10        deb     CVE-2022-2287        Low         < 0.1% (18th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48234       Low         < 0.1% (18th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48234       Low         < 0.1% (18th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48234       Low         < 0.1% (18th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2923        Medium      < 0.1% (10th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2923        Medium      < 0.1% (10th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2923        Medium      < 0.1% (10th)  < 0.1         
+login                          1:4.8.1-2ubuntu2              1:4.8.1-2ubuntu2.1            deb     CVE-2013-4235        Low         < 0.1% (18th)  < 0.1         
+passwd                         1:4.8.1-2ubuntu2              1:4.8.1-2ubuntu2.1            deb     CVE-2013-4235        Low         < 0.1% (18th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-9230        Medium      < 0.1% (9th)   < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.20             deb     CVE-2025-9230        Medium      < 0.1% (9th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0288        Medium      < 0.1% (9th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0288        Medium      < 0.1% (9th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0288        Medium      < 0.1% (9th)   < 0.1         
+libcap2                        1:2.44-1build3                1:2.44-1ubuntu0.22.04.2       deb     CVE-2025-1390        Medium      < 0.1% (9th)   < 0.1         
+libcap2-bin                    1:2.44-1build3                1:2.44-1ubuntu0.22.04.2       deb     CVE-2025-1390        Medium      < 0.1% (9th)   < 0.1         
+libpam-systemd                 249.11-0ubuntu3.4             249.11-0ubuntu3.7             deb     CVE-2022-4415        Medium      < 0.1% (9th)   < 0.1         
+libsystemd0                    249.11-0ubuntu3.4             249.11-0ubuntu3.7             deb     CVE-2022-4415        Medium      < 0.1% (9th)   < 0.1         
+libudev1                       249.11-0ubuntu3.4             249.11-0ubuntu3.7             deb     CVE-2022-4415        Medium      < 0.1% (9th)   < 0.1         
+systemd                        249.11-0ubuntu3.4             249.11-0ubuntu3.7             deb     CVE-2022-4415        Medium      < 0.1% (9th)   < 0.1         
+systemd-sysv                   249.11-0ubuntu3.4             249.11-0ubuntu3.7             deb     CVE-2022-4415        Medium      < 0.1% (9th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3278        Low         < 0.1% (16th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3278        Low         < 0.1% (16th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3278        Low         < 0.1% (16th)  < 0.1         
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.14           deb     CVE-2026-3497        Medium      < 0.1% (9th)   < 0.1         
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.14           deb     CVE-2026-3497        Medium      < 0.1% (9th)   < 0.1         
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.14           deb     CVE-2026-3497        Medium      < 0.1% (9th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0051        Medium      < 0.1% (9th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0051        Medium      < 0.1% (9th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0051        Medium      < 0.1% (9th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48233       Low         < 0.1% (16th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48237       Low         < 0.1% (16th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48233       Low         < 0.1% (16th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48237       Low         < 0.1% (16th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48233       Low         < 0.1% (16th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48237       Low         < 0.1% (16th)  < 0.1         
+libncurses6                    6.3-2ubuntu0.1                                              deb     CVE-2023-50495       Low         < 0.1% (16th)  < 0.1         
+libncursesw6                   6.3-2ubuntu0.1                                              deb     CVE-2023-50495       Low         < 0.1% (16th)  < 0.1         
+libtinfo6                      6.3-2ubuntu0.1                                              deb     CVE-2023-50495       Low         < 0.1% (16th)  < 0.1         
+ncurses-base                   6.3-2                                                       deb     CVE-2023-50495       Low         < 0.1% (16th)  < 0.1         
+ncurses-bin                    6.3-2                                                       deb     CVE-2023-50495       Low         < 0.1% (16th)  < 0.1         
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.6        deb     CVE-2025-8277        Low         < 0.1% (16th)  < 0.1         
+gcc-12-base                    12.3.0-1ubuntu1~22.04.3                                     deb     CVE-2022-27943       Low         < 0.1% (15th)  < 0.1         
+libgcc-s1                      12.3.0-1ubuntu1~22.04.3                                     deb     CVE-2022-27943       Low         < 0.1% (15th)  < 0.1         
+libgomp1                       12.3.0-1ubuntu1~22.04.3                                     deb     CVE-2022-27943       Low         < 0.1% (15th)  < 0.1         
+libstdc++6                     12.3.0-1ubuntu1~22.04.3                                     deb     CVE-2022-27943       Low         < 0.1% (15th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2023-1255        Low         < 0.1% (15th)  < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.10             deb     CVE-2023-1255        Low         < 0.1% (15th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2849        Low         < 0.1% (15th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2849        Low         < 0.1% (15th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2849        Low         < 0.1% (15th)  < 0.1         
+minimatch                      9.0.5                         9.0.6                         npm     GHSA-3ppc-4f35-3m26  High        < 0.1% (4th)   < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-55131       Medium      < 0.1% (8th)   < 0.1         
+tar                            6.2.1                         7.5.7                         npm     GHSA-34x7-hfp2-rc4v  High        < 0.1% (4th)   < 0.1         
+libpcre2-8-0                   10.39-3build1                                               deb     CVE-2022-41409       Low         < 0.1% (14th)  < 0.1         
+libicu70                       70.1-2                                                      deb     CVE-2025-5222        Low         < 0.1% (14th)  < 0.1         
+minimatch                      9.0.5                         9.0.7                         npm     GHSA-7r86-cg39-jmmj  High        < 0.1% (4th)   < 0.1         
+dirmngr                        2.2.27-3ubuntu2.1             2.2.27-3ubuntu2.5             deb     CVE-2025-68973       High        < 0.1% (4th)   < 0.1         
+gpg                            2.2.27-3ubuntu2.1             2.2.27-3ubuntu2.5             deb     CVE-2025-68973       High        < 0.1% (4th)   < 0.1         
+gpg-agent                      2.2.27-3ubuntu2.1             2.2.27-3ubuntu2.5             deb     CVE-2025-68973       High        < 0.1% (4th)   < 0.1         
+gpgconf                        2.2.27-3ubuntu2.1             2.2.27-3ubuntu2.5             deb     CVE-2025-68973       High        < 0.1% (4th)   < 0.1         
+gpgv                           2.2.27-3ubuntu2.1             2.2.27-3ubuntu2.5             deb     CVE-2025-68973       High        < 0.1% (4th)   < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-59466       Medium      < 0.1% (7th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4735        Medium      < 0.1% (7th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4735        Medium      < 0.1% (7th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4735        Medium      < 0.1% (7th)   < 0.1         
+libpam-modules                 1.4.0-11ubuntu2               1.4.0-11ubuntu2.6             deb     CVE-2025-6020        Medium      < 0.1% (7th)   < 0.1         
+libpam-modules-bin             1.4.0-11ubuntu2               1.4.0-11ubuntu2.6             deb     CVE-2025-6020        Medium      < 0.1% (7th)   < 0.1         
+libpam-runtime                 1.4.0-11ubuntu2               1.4.0-11ubuntu2.6             deb     CVE-2025-6020        Medium      < 0.1% (7th)   < 0.1         
+libpam0g                       1.4.0-11ubuntu2               1.4.0-11ubuntu2.6             deb     CVE-2025-6020        Medium      < 0.1% (7th)   < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.8             deb     CVE-2023-23915       Low         < 0.1% (13th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2026-2673        Low         < 0.1% (13th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1785        Low         < 0.1% (13th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1785        Low         < 0.1% (13th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1785        Low         < 0.1% (13th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1725        Low         < 0.1% (13th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1725        Low         < 0.1% (13th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1725        Low         < 0.1% (13th)  < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-7039        Low         < 0.1% (13th)  < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-7039        Low         < 0.1% (13th)  < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-7039        Low         < 0.1% (13th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2816        Low         < 0.1% (13th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2816        Low         < 0.1% (13th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2816        Low         < 0.1% (13th)  < 0.1         
+libgssapi-krb5-2               1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2024-26458       Negligible  0.3% (48th)    < 0.1         
+libk5crypto3                   1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2024-26458       Negligible  0.3% (48th)    < 0.1         
+libkrb5-3                      1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2024-26458       Negligible  0.3% (48th)    < 0.1         
+libkrb5support0                1.19.2-2                      1.19.2-2ubuntu0.6             deb     CVE-2024-26458       Negligible  0.3% (48th)    < 0.1         
+minimatch                      9.0.5                         9.0.7                         npm     GHSA-23c5-xmqv-rm74  High        < 0.1% (3rd)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-26269       Low         < 0.1% (12th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-26269       Low         < 0.1% (12th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-26269       Low         < 0.1% (12th)  < 0.1         
+dirmngr                        2.2.27-3ubuntu2.1             2.2.27-3ubuntu2.3             deb     CVE-2025-30258       Medium      < 0.1% (6th)   < 0.1         
+gpg                            2.2.27-3ubuntu2.1             2.2.27-3ubuntu2.3             deb     CVE-2025-30258       Medium      < 0.1% (6th)   < 0.1         
+gpg-agent                      2.2.27-3ubuntu2.1             2.2.27-3ubuntu2.3             deb     CVE-2025-30258       Medium      < 0.1% (6th)   < 0.1         
+gpgconf                        2.2.27-3ubuntu2.1             2.2.27-3ubuntu2.3             deb     CVE-2025-30258       Medium      < 0.1% (6th)   < 0.1         
+gpgv                           2.2.27-3ubuntu2.1             2.2.27-3ubuntu2.3             deb     CVE-2025-30258       Medium      < 0.1% (6th)   < 0.1         
+gir1.2-packagekitglib-1.0      1.2.5-2ubuntu2                                              deb     CVE-2022-0987        Low         < 0.1% (12th)  < 0.1         
+libpackagekit-glib2-18         1.2.5-2ubuntu2                                              deb     CVE-2022-0987        Low         < 0.1% (12th)  < 0.1         
+packagekit                     1.2.5-2ubuntu2                                              deb     CVE-2022-0987        Low         < 0.1% (12th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0054        Medium      < 0.1% (6th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0054        Medium      < 0.1% (6th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.4         deb     CVE-2023-0054        Medium      < 0.1% (6th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48236       Low         < 0.1% (11th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48236       Low         < 0.1% (11th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-48236       Low         < 0.1% (11th)  < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-5535        Medium      < 0.1% (6th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-5535        Medium      < 0.1% (6th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-5535        Medium      < 0.1% (6th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4781        Medium      < 0.1% (5th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4781        Medium      < 0.1% (5th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-4781        Medium      < 0.1% (5th)   < 0.1         
+js-yaml                        3.14.1                        3.14.2                        npm     GHSA-mh29-5h37-fv8m  Medium      < 0.1% (5th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2581        Low         < 0.1% (11th)  < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2581        Low         < 0.1% (11th)  < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-2581        Low         < 0.1% (11th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2026-21636       Medium      < 0.1% (5th)   < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-9231        Medium      < 0.1% (5th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.8         deb     CVE-2023-2426        Medium      < 0.1% (5th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.8         deb     CVE-2023-2426        Medium      < 0.1% (5th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.8         deb     CVE-2023-2426        Medium      < 0.1% (5th)   < 0.1         
+libpam-systemd                 249.11-0ubuntu3.4             249.11-0ubuntu3.7             deb     CVE-2022-3821        Medium      < 0.1% (5th)   < 0.1         
+libsystemd0                    249.11-0ubuntu3.4             249.11-0ubuntu3.7             deb     CVE-2022-3821        Medium      < 0.1% (5th)   < 0.1         
+libudev1                       249.11-0ubuntu3.4             249.11-0ubuntu3.7             deb     CVE-2022-3821        Medium      < 0.1% (5th)   < 0.1         
+systemd                        249.11-0ubuntu3.4             249.11-0ubuntu3.7             deb     CVE-2022-3821        Medium      < 0.1% (5th)   < 0.1         
+systemd-sysv                   249.11-0ubuntu3.4             249.11-0ubuntu3.7             deb     CVE-2022-3821        Medium      < 0.1% (5th)   < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-9232        Low         < 0.1% (10th)  < 0.1         
+dpkg                           1.21.1ubuntu2.1                                             deb     CVE-2026-2219        Medium      < 0.1% (5th)   < 0.1         
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.4        deb     CVE-2025-4877        Medium      < 0.1% (5th)   < 0.1         
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.13              deb     CVE-2026-0915        Medium      < 0.1% (5th)   < 0.1         
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.13              deb     CVE-2026-0915        Medium      < 0.1% (5th)   < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.22            deb     CVE-2025-15079       Low         < 0.1% (10th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-69421       Low         < 0.1% (9th)   < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.21             deb     CVE-2025-69421       Low         < 0.1% (9th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-5441        Medium      < 0.1% (4th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-5441        Medium      < 0.1% (4th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.13        deb     CVE-2023-5441        Medium      < 0.1% (4th)   < 0.1         
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.4        deb     CVE-2025-4878        Medium      < 0.1% (4th)   < 0.1         
+libpython3.10-minimal          3.10.12-1~22.04.15                                          deb     CVE-2026-4224        Medium      < 0.1% (4th)   < 0.1         
+libpython3.10-stdlib           3.10.12-1~22.04.15                                          deb     CVE-2026-4224        Medium      < 0.1% (4th)   < 0.1         
+python3.10                     3.10.12-1~22.04.15                                          deb     CVE-2026-4224        Medium      < 0.1% (4th)   < 0.1         
+python3.10-minimal             3.10.12-1~22.04.15                                          deb     CVE-2026-4224        Medium      < 0.1% (4th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.8         deb     CVE-2023-2609        Medium      < 0.1% (4th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.8         deb     CVE-2023-2609        Medium      < 0.1% (4th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.8         deb     CVE-2023-2609        Medium      < 0.1% (4th)   < 0.1         
+python-apt-common              2.3.0ubuntu2.1                2.4.0ubuntu4.1                deb     CVE-2025-6966        Medium      < 0.1% (4th)   < 0.1         
+python3-apt                    2.3.0ubuntu2.1                2.4.0ubuntu4.1                deb     CVE-2025-6966        Medium      < 0.1% (4th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3153        Low         < 0.1% (8th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3153        Low         < 0.1% (8th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-3153        Low         < 0.1% (8th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2874        Low         < 0.1% (8th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2874        Low         < 0.1% (8th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.11        deb     CVE-2022-2874        Low         < 0.1% (8th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1771        Low         < 0.1% (8th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1771        Low         < 0.1% (8th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2022-1771        Low         < 0.1% (8th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.8         deb     CVE-2023-2610        Medium      < 0.1% (4th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.8         deb     CVE-2023-2610        Medium      < 0.1% (4th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.8         deb     CVE-2023-2610        Medium      < 0.1% (4th)   < 0.1         
+libnghttp2-14                  1.43.0-1build3                                              deb     CVE-2026-27135       Medium      < 0.1% (3rd)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3352        Low         < 0.1% (7th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3352        Low         < 0.1% (7th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3352        Low         < 0.1% (7th)   < 0.1         
+login                          1:4.8.1-2ubuntu2                                            deb     CVE-2023-29383       Low         < 0.1% (7th)   < 0.1         
+passwd                         1:4.8.1-2ubuntu2                                            deb     CVE-2023-29383       Low         < 0.1% (7th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1733        Low         < 0.1% (7th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1733        Low         < 0.1% (7th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.5         deb     CVE-2022-1733        Low         < 0.1% (7th)   < 0.1         
+perl                           5.38.5                        5.41.13                       binary  CVE-2025-40909       Medium      < 0.1% (3rd)   < 0.1         
+python3-zipp                   1.0.0-3                       1.0.0-3ubuntu0.1              deb     CVE-2024-5569        Medium      < 0.1% (3rd)   < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.23            deb     CVE-2026-3783        Medium      < 0.1% (3rd)   < 0.1         
+libpython3.10-minimal          3.10.12-1~22.04.15                                          deb     CVE-2026-2297        Medium      < 0.1% (3rd)   < 0.1         
+libpython3.10-stdlib           3.10.12-1~22.04.15                                          deb     CVE-2026-2297        Medium      < 0.1% (3rd)   < 0.1         
+python3.10                     3.10.12-1~22.04.15                                          deb     CVE-2026-2297        Medium      < 0.1% (3rd)   < 0.1         
+python3.10-minimal             3.10.12-1~22.04.15                                          deb     CVE-2026-2297        Medium      < 0.1% (3rd)   < 0.1         
+brace-expansion                2.0.1                         2.0.2                         npm     GHSA-v6h2-p8h4-qcjw  Low         < 0.1% (8th)   < 0.1         
+libncurses6                    6.3-2ubuntu0.1                                              deb     CVE-2025-6141        Low         < 0.1% (7th)   < 0.1         
+libncursesw6                   6.3-2ubuntu0.1                                              deb     CVE-2025-6141        Low         < 0.1% (7th)   < 0.1         
+libtinfo6                      6.3-2ubuntu0.1                                              deb     CVE-2025-6141        Low         < 0.1% (7th)   < 0.1         
+ncurses-base                   6.3-2                                                       deb     CVE-2025-6141        Low         < 0.1% (7th)   < 0.1         
+ncurses-bin                    6.3-2                                                       deb     CVE-2025-6141        Low         < 0.1% (7th)   < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.22            deb     CVE-2025-14524       Low         < 0.1% (7th)   < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.9             deb     CVE-2026-1484        Medium      < 0.1% (3rd)   < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.9             deb     CVE-2026-1484        Medium      < 0.1% (3rd)   < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.9             deb     CVE-2026-1484        Medium      < 0.1% (3rd)   < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2026-22795       Low         < 0.1% (6th)   < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.21             deb     CVE-2026-22795       Low         < 0.1% (6th)   < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-68160       Low         < 0.1% (6th)   < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.21             deb     CVE-2025-68160       Low         < 0.1% (6th)   < 0.1         
+libpam-modules                 1.4.0-11ubuntu2                                             deb     CVE-2025-8941        Medium      < 0.1% (2nd)   < 0.1         
+libpam-modules-bin             1.4.0-11ubuntu2                                             deb     CVE-2025-8941        Medium      < 0.1% (2nd)   < 0.1         
+libpam-runtime                 1.4.0-11ubuntu2                                             deb     CVE-2025-8941        Medium      < 0.1% (2nd)   < 0.1         
+libpam0g                       1.4.0-11ubuntu2                                             deb     CVE-2025-8941        Medium      < 0.1% (2nd)   < 0.1         
+tar                            6.2.1                         7.5.4                         npm     GHSA-r6q2-hw4h-h46w  High        < 0.1% (0th)   < 0.1         
+libexpat1                      2.4.7-1ubuntu0.7                                            deb     CVE-2026-32776       Medium      < 0.1% (2nd)   < 0.1         
+libexpat1                      2.4.7-1ubuntu0.7                                            deb     CVE-2026-32778       Medium      < 0.1% (2nd)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1                                       deb     CVE-2026-32249       Medium      < 0.1% (2nd)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1                                       deb     CVE-2026-32249       Medium      < 0.1% (2nd)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1                                       deb     CVE-2026-32249       Medium      < 0.1% (2nd)   < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-55130       Medium      < 0.1% (1st)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-46246       Medium      < 0.1% (1st)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-46246       Medium      < 0.1% (1st)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.15        deb     CVE-2023-46246       Medium      < 0.1% (1st)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28417       Medium      < 0.1% (1st)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28417       Medium      < 0.1% (1st)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28417       Medium      < 0.1% (1st)   < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-15468       Low         < 0.1% (5th)   < 0.1         
+libpython3.10-minimal          3.10.12-1~22.04.15                                          deb     CVE-2025-13462       Medium      < 0.1% (1st)   < 0.1         
+libpython3.10-stdlib           3.10.12-1~22.04.15                                          deb     CVE-2025-13462       Medium      < 0.1% (1st)   < 0.1         
+python3.10                     3.10.12-1~22.04.15                                          deb     CVE-2025-13462       Medium      < 0.1% (1st)   < 0.1         
+python3.10-minimal             3.10.12-1~22.04.15                                          deb     CVE-2025-13462       Medium      < 0.1% (1st)   < 0.1         
+libexpat1                      2.4.7-1ubuntu0.7                                            deb     CVE-2026-32777       Medium      < 0.1% (1st)   < 0.1         
+libpcre3                       2:8.39-13ubuntu0.22.04.1                                    deb     CVE-2017-11164       Negligible  0.1% (30th)    < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3491        Low         < 0.1% (4th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3491        Low         < 0.1% (4th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.12        deb     CVE-2022-3491        Low         < 0.1% (4th)   < 0.1         
+tar                            6.2.1                         7.5.3                         npm     GHSA-8qq5-rm4j-mr97  High        < 0.1% (0th)   < 0.1         
+tar                            6.2.1                         7.5.11                        npm     GHSA-9ppj-qmqm-q256  High        < 0.1% (0th)   < 0.1         
+diff                           1.0.8                         3.5.1                         npm     GHSA-73rr-hh4g-fpgx  Low         < 0.1% (4th)   < 0.1         
+diff                           5.2.0                         5.2.2                         npm     GHSA-73rr-hh4g-fpgx  Low         < 0.1% (4th)   < 0.1         
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.13              deb     CVE-2026-0861        Medium      < 0.1% (1st)   < 0.1         
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.13              deb     CVE-2026-0861        Medium      < 0.1% (1st)   < 0.1         
+libpam-systemd                 249.11-0ubuntu3.4             249.11-0ubuntu3.19            deb     CVE-2026-29111       Medium      < 0.1% (1st)   < 0.1         
+libsystemd0                    249.11-0ubuntu3.4             249.11-0ubuntu3.19            deb     CVE-2026-29111       Medium      < 0.1% (1st)   < 0.1         
+libudev1                       249.11-0ubuntu3.4             249.11-0ubuntu3.19            deb     CVE-2026-29111       Medium      < 0.1% (1st)   < 0.1         
+systemd                        249.11-0ubuntu3.4             249.11-0ubuntu3.19            deb     CVE-2026-29111       Medium      < 0.1% (1st)   < 0.1         
+systemd-sysv                   249.11-0ubuntu3.4             249.11-0ubuntu3.19            deb     CVE-2026-29111       Medium      < 0.1% (1st)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28421       Medium      < 0.1% (1st)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28421       Medium      < 0.1% (1st)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28421       Medium      < 0.1% (1st)   < 0.1         
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.14           deb     CVE-2025-61985       Low         < 0.1% (3rd)   < 0.1         
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.14           deb     CVE-2025-61985       Low         < 0.1% (3rd)   < 0.1         
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.14           deb     CVE-2025-61985       Low         < 0.1% (3rd)   < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.10            deb     CVE-2023-27538       Low         < 0.1% (3rd)   < 0.1         
+libpam-modules                 1.4.0-11ubuntu2               1.4.0-11ubuntu2.1             deb     CVE-2022-28321       Negligible  < 0.1% (26th)  < 0.1         
+libpam-modules-bin             1.4.0-11ubuntu2               1.4.0-11ubuntu2.1             deb     CVE-2022-28321       Negligible  < 0.1% (26th)  < 0.1         
+libpam-runtime                 1.4.0-11ubuntu2               1.4.0-11ubuntu2.1             deb     CVE-2022-28321       Negligible  < 0.1% (26th)  < 0.1         
+libpam0g                       1.4.0-11ubuntu2               1.4.0-11ubuntu2.1             deb     CVE-2022-28321       Negligible  < 0.1% (26th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-55132       Medium      < 0.1% (0th)   < 0.1         
+python3-cryptography           3.4.8-1ubuntu2                3.4.8-1ubuntu2.3              deb     CVE-2026-26007       Medium      < 0.1% (0th)   < 0.1         
+python3-jwt                    2.3.0-1ubuntu0.2                                            deb     CVE-2026-32597       Medium      < 0.1% (0th)   < 0.1         
+login                          1:4.8.1-2ubuntu2              1:4.8.1-2ubuntu2.2            deb     CVE-2023-4641        Low         < 0.1% (3rd)   < 0.1         
+passwd                         1:4.8.1-2ubuntu2              1:4.8.1-2ubuntu2.2            deb     CVE-2023-4641        Low         < 0.1% (3rd)   < 0.1         
+dirmngr                        2.2.27-3ubuntu2.1                                           deb     CVE-2022-3219        Low         < 0.1% (3rd)   < 0.1         
+gpg                            2.2.27-3ubuntu2.1                                           deb     CVE-2022-3219        Low         < 0.1% (3rd)   < 0.1         
+gpg-agent                      2.2.27-3ubuntu2.1                                           deb     CVE-2022-3219        Low         < 0.1% (3rd)   < 0.1         
+gpgconf                        2.2.27-3ubuntu2.1                                           deb     CVE-2022-3219        Low         < 0.1% (3rd)   < 0.1         
+gpgv                           2.2.27-3ubuntu2.1                                           deb     CVE-2022-3219        Low         < 0.1% (3rd)   < 0.1         
+libcap2                        1:2.44-1build3                1:2.44-1ubuntu0.22.04.1       deb     CVE-2023-2602        Low         < 0.1% (3rd)   < 0.1         
+libcap2-bin                    1:2.44-1build3                1:2.44-1ubuntu0.22.04.1       deb     CVE-2023-2602        Low         < 0.1% (3rd)   < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.23            deb     CVE-2026-3784        Low         < 0.1% (2nd)   < 0.1         
+libbpf0                        1:0.5.0-1ubuntu22.04.1                                      deb     CVE-2025-29481       Negligible  < 0.1% (24th)  < 0.1         
+libgnutls30                    3.7.3-4ubuntu1.1              3.7.3-4ubuntu1.8              deb     CVE-2025-9820        Low         < 0.1% (2nd)   < 0.1         
+libexpat1                      2.4.7-1ubuntu0.7                                            deb     CVE-2025-66382       Medium      < 0.1% (0th)   < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-13601       Medium      < 0.1% (0th)   < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-13601       Medium      < 0.1% (0th)   < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.7             deb     CVE-2025-13601       Medium      < 0.1% (0th)   < 0.1         
+tar                            6.2.1                         7.5.10                        npm     GHSA-qffp-2rhf-9h96  High        < 0.1% (0th)   < 0.1         
+libprocps8                     2:3.3.17-6ubuntu2             2:3.3.17-6ubuntu2.1           deb     CVE-2023-4016        Low         < 0.1% (2nd)   < 0.1         
+procps                         2:3.3.17-6ubuntu2             2:3.3.17-6ubuntu2.1           deb     CVE-2023-4016        Low         < 0.1% (2nd)   < 0.1         
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.5        deb     CVE-2025-8114        Low         < 0.1% (2nd)   < 0.1         
+gir1.2-packagekitglib-1.0      1.2.5-2ubuntu2                                              deb     CVE-2024-0217        Low         < 0.1% (2nd)   < 0.1         
+libpackagekit-glib2-18         1.2.5-2ubuntu2                                              deb     CVE-2024-0217        Low         < 0.1% (2nd)   < 0.1         
+packagekit                     1.2.5-2ubuntu2                                              deb     CVE-2024-0217        Low         < 0.1% (2nd)   < 0.1         
+tar                            6.2.1                         7.5.8                         npm     GHSA-83g3-92jg-28cx  High        < 0.1% (0th)   < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.22            deb     CVE-2025-14017       Medium      < 0.1% (0th)   < 0.1         
+libpython3.10-minimal          3.10.12-1~22.04.15                                          deb     CVE-2026-3479        Medium      < 0.1% (0th)   < 0.1         
+libpython3.10-stdlib           3.10.12-1~22.04.15                                          deb     CVE-2026-3479        Medium      < 0.1% (0th)   < 0.1         
+python3.10                     3.10.12-1~22.04.15                                          deb     CVE-2026-3479        Medium      < 0.1% (0th)   < 0.1         
+python3.10-minimal             3.10.12-1~22.04.15                                          deb     CVE-2026-3479        Medium      < 0.1% (0th)   < 0.1         
+libc-bin                       2.35-0ubuntu3.1               2.35-0ubuntu3.11              deb     CVE-2025-8058        Medium      < 0.1% (0th)   < 0.1         
+locales                        2.35-0ubuntu3.1               2.35-0ubuntu3.11              deb     CVE-2025-8058        Medium      < 0.1% (0th)   < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-11187       Medium      < 0.1% (0th)   < 0.1         
+webpack                        5.103.0                       5.104.0                       npm     GHSA-38r7-794h-5758  Low         < 0.1% (1st)   < 0.1         
+webpack                        5.103.0                       5.104.1                       npm     GHSA-8fgc-7cc6-rx7x  Low         < 0.1% (1st)   < 0.1         
+libcurl3-gnutls                7.81.0-1ubuntu1.4             7.81.0-1ubuntu1.10            deb     CVE-2023-27536       Low         < 0.1% (1st)   < 0.1         
+openssh-client                 1:8.9p1-3                     1:8.9p1-3ubuntu0.14           deb     CVE-2025-61984       Low         < 0.1% (1st)   < 0.1         
+openssh-server                 1:8.9p1-3                     1:8.9p1-3ubuntu0.14           deb     CVE-2025-61984       Low         < 0.1% (1st)   < 0.1         
+openssh-sftp-server            1:8.9p1-3                     1:8.9p1-3ubuntu0.14           deb     CVE-2025-61984       Low         < 0.1% (1st)   < 0.1         
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.9             deb     CVE-2026-1485        Medium      < 0.1% (0th)   < 0.1         
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.9             deb     CVE-2026-1485        Medium      < 0.1% (0th)   < 0.1         
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.9             deb     CVE-2026-1485        Medium      < 0.1% (0th)   < 0.1         
+libpolkit-agent-1-0            0.105-33                                                    deb     CVE-2025-7519        Low         < 0.1% (0th)   < 0.1         
+libpolkit-gobject-1-0          0.105-33                                                    deb     CVE-2025-7519        Low         < 0.1% (0th)   < 0.1         
+pkexec                         0.105-33                                                    deb     CVE-2025-7519        Low         < 0.1% (0th)   < 0.1         
+policykit-1                    0.105-33                                                    deb     CVE-2025-7519        Low         < 0.1% (0th)   < 0.1         
+polkitd                        0.105-33                                                    deb     CVE-2025-7519        Low         < 0.1% (0th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28420       Medium      < 0.1% (0th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28422       Medium      < 0.1% (0th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28420       Medium      < 0.1% (0th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28422       Medium      < 0.1% (0th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28420       Medium      < 0.1% (0th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28422       Medium      < 0.1% (0th)   < 0.1         
+ncurses-base                   6.3-2                         6.3-2ubuntu0.1                deb     CVE-2022-29458       Negligible  < 0.1% (12th)  < 0.1         
+ncurses-bin                    6.3-2                         6.3-2ubuntu0.1                deb     CVE-2022-29458       Negligible  < 0.1% (12th)  < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-69418       Low         < 0.1% (0th)   < 0.1         
+openssl                        3.0.2-0ubuntu1.6              3.0.2-0ubuntu1.21             deb     CVE-2025-69418       Low         < 0.1% (0th)   < 0.1         
+zlib1g                         1:1.2.11.dfsg-2ubuntu9.2                                    deb     CVE-2026-27171       Low         < 0.1% (0th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28419       Medium      < 0.1% (0th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28419       Medium      < 0.1% (0th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28419       Medium      < 0.1% (0th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28418       Medium      < 0.1% (0th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28418       Medium      < 0.1% (0th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-28418       Medium      < 0.1% (0th)   < 0.1         
+dirmngr                        2.2.27-3ubuntu2.1                                           deb     CVE-2025-68972       Medium      < 0.1% (0th)   < 0.1         
+gpg                            2.2.27-3ubuntu2.1                                           deb     CVE-2025-68972       Medium      < 0.1% (0th)   < 0.1         
+gpg-agent                      2.2.27-3ubuntu2.1                                           deb     CVE-2025-68972       Medium      < 0.1% (0th)   < 0.1         
+gpgconf                        2.2.27-3ubuntu2.1                                           deb     CVE-2025-68972       Medium      < 0.1% (0th)   < 0.1         
+gpgv                           2.2.27-3ubuntu2.1                                           deb     CVE-2025-68972       Medium      < 0.1% (0th)   < 0.1         
+nodejs                         20.20.0-1nodesource1                                        deb     CVE-2025-15469       Low         < 0.1% (0th)   < 0.1         
+vim-common                     2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-25749       Low         < 0.1% (0th)   < 0.1         
+vim-tiny                       2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-25749       Low         < 0.1% (0th)   < 0.1         
+xxd                            2:8.2.3995-1ubuntu2.1         2:8.2.3995-1ubuntu2.26        deb     CVE-2026-25749       Low         < 0.1% (0th)   < 0.1         
+diff                           1.0.8                         3.5.0                         npm     GHSA-h6ch-v84p-w6p9  High        N/A            N/A           
+serialize-javascript           6.0.2                         7.0.3                         npm     GHSA-5c6j-r48x-rmvq  High        N/A            N/A           
+libsqlite3-0                   3.37.2-2                      3.37.2-2ubuntu0.4             deb     CVE-2025-52099       Medium      N/A            N/A           
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.6        deb     CVE-2026-0964        Medium      N/A            N/A           
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.6        deb     CVE-2026-0967        Medium      N/A            N/A           
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.6        deb     CVE-2026-0968        Medium      N/A            N/A           
+@eslint/plugin-kit             0.2.8                         0.3.4                         npm     GHSA-xffm-g5w8-qvg7  Low         N/A            N/A           
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-24593       Low         N/A            N/A           
+libglib2.0-0                   2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-25180       Low         N/A            N/A           
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-24593       Low         N/A            N/A           
+libglib2.0-bin                 2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-25180       Low         N/A            N/A           
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-24593       Low         N/A            N/A           
+libglib2.0-data                2.72.1-1                      2.72.4-0ubuntu2.2             deb     CVE-2023-25180       Low         N/A            N/A           
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.6        deb     CVE-2026-0965        Low         N/A            N/A           
+libssh-4                       0.9.6-2build1                 0.9.6-2ubuntu0.22.04.6        deb     CVE-2026-0966        Low         N/A            N/A

@@ -408,3 +408,55 @@ tasks:
         echo "Building translations..."
         make -C po all_quiet deploy
         echo "  ✓ Translations built"
+
+  # =====================
+  # SBOM & SECURITY
+  # =====================
+  sbom:
+    desc: Generate SBOM (SPDX + CycloneDX) for Docker image
+    cmds:
+      - |
+        echo "Generating SBOM for musicbrainz-server:arm64..."
+        mkdir -p sbom
+        syft musicbrainz-server:arm64 \
+          -o spdx-json=sbom/musicbrainz-server-arm64.spdx.json \
+          -o cyclonedx-json=sbom/musicbrainz-server-arm64.cdx.json
+        echo "  ✓ SBOM written to sbom/"
+
+  scan:
+    desc: Vulnerability scan Docker image (Grype)
+    cmds:
+      - |
+        echo "Scanning musicbrainz-server:arm64 for vulnerabilities..."
+        grype musicbrainz-server:arm64 --output table --fail-on critical | tee sbom/grype-scan-arm64.txt
+        echo ""
+        echo "Summary:"
+        grep -c 'High' sbom/grype-scan-arm64.txt || true
+        echo " High"
+        grep -c 'Critical' sbom/grype-scan-arm64.txt || true
+        echo " Critical"
+
+  audit:
+    desc: Full security audit (SBOM + scan + deps)
+    cmds:
+      - task: sbom
+      - task: scan
+      - |
+        echo ""
+        echo "  ✓ Security audit complete"
+
+  docker:build:
+    desc: Build ARM64 Docker image
+    cmds:
+      - |
+        echo "Building ARM64 image..."
+        make -C docker config
+        docker build --platform linux/arm64 -f docker/Dockerfile.website -t musicbrainz-server:arm64 .
+
+  docker:run:
+    desc: Run hardened ARM64 container (requires musicbrainz-docker backend)
+    cmds:
+      - |
+        echo "Starting hardened ARM64 container..."
+        docker compose -f docker/docker-compose.server.yml up -d
+        echo "  Web UI: http://musicbrainz-arm64.orb.local:5000/"
