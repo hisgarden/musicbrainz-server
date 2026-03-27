@@ -1,0 +1,105 @@
+# Hardened single-service compose for musicbrainz-server:arm64
+#
+# Usage (assumes backend services from musicbrainz-docker are running):
+#   docker compose -f docker/docker-compose.server.yml up -d
+#
+# Connects to existing musicbrainz-docker_backend network for
+# shared access to db, redis, mq, search.
+
+services:
+  musicbrainz:
+    image: musicbrainz-server:arm64
+    container_name: musicbrainz-arm64
+
+    # Security: drop all capabilities, add back minimum needed
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETUID
+      - SETGID
+      - DAC_OVERRIDE
+    security_opt:
+      - no-new-privileges:true
+
+    # Tmpfs for writable paths
+    # Note: read_only:true is not compatible with MBS — the app writes
+    # PID files, sockets, compiled templates, and generated DBDefs to
+    # the working directory. Instead we limit writable dirs via tmpfs.
+    tmpfs:
+      - /tmp:size=100m
+      - /var/run:size=10m
+
+    # Resource limits
+    mem_limit: 1g
+    pids_limit: 300
+
+    # PID 1 handling (zombie reaping)
+    init: true
+
+    # Restart policy
+    restart: unless-stopped
+
+    # Health check
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:5000/ws/2/artist/65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab?fmt=json"]
+      interval: 30s
+      timeout: 10s
+      start_period: 120s
+      retries: 3
+
+    # Logging with rotation
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+    # Environment
+    environment:
+      POSTGRES_USER: musicbrainz
+      POSTGRES_PASSWORD: musicbrainz
+      MUSICBRAINZ_SERVER_PROCESSES: 4
+      MUSICBRAINZ_USE_PROXY: 0
+      MUSICBRAINZ_WEB_SERVER_HOST: musicbrainz-arm64.orb.local
+      MUSICBRAINZ_WEB_SERVER_PORT: 5000
+      MUSICBRAINZ_CATALYST_DEBUG: 0
+      MUSICBRAINZ_DB_SCHEMA_SEQUENCE: 30
+      MUSICBRAINZ_DEVELOPMENT_SERVER: 0
+      MUSICBRAINZ_POSTGRES_SERVER: db
+      MUSICBRAINZ_POSTGRES_READONLY_SERVER: db
+      MUSICBRAINZ_RABBITMQ_SERVER: mq
+      MUSICBRAINZ_REDIS_SERVER: redis
+      MUSICBRAINZ_SEARCH_SERVER: search:8983/solr
+      MUSICBRAINZ_STANDALONE_SERVER: 0
+      RENDERER_WORKERS: 4
+      SSR_CACHE_TTL: 300
+
+    # Volumes
+    volumes:
+      - type: bind
+        source: ${MBS_DBDEFS_PATH:-/tmp/DBDefs.pm}
+        target: /home/musicbrainz/musicbrainz-server/lib/DBDefs.pm
+        read_only: true
+
+    # Connect to existing musicbrainz-docker backend network
+    networks:
+      - musicbrainz-docker_backend
+
+    # Startup command
+    # NOTE: No webpack recompile needed — server.js loads DBDefs from
+    # disk at runtime (externalized). Only dbdefs_to_js.pl generates the files.
+    command: >
+      bash -c '
+        cd /home/musicbrainz/musicbrainz-server
+        ln -sf /home/musicbrainz/musicbrainz-server /musicbrainz-server/.link 2>/dev/null || true
+        mkdir -p /musicbrainz-server/.nyc_output 2>/dev/null || true
+        carton exec -- ./script/dbdefs_to_js.pl
+        RENDERER_WORKERS=4 carton exec -- start_server --path /tmp/musicbrainz-template-renderer.socket node root/static/build/server.js &
+        sleep 5
+        exec carton exec -- start_server --port=5000 -- plackup -I lib -s Starlet -E deployment --max-workers 4 --pid /tmp/fcgi.pid
+      '
+
+networks:
+  musicbrainz-docker_backend:
+    external: true

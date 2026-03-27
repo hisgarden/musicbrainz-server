@@ -17,13 +17,55 @@
 # CSS to build into the image, and then remove the useless server JS files
 # which contain sample configuration.
 
+# Cache bust: 2026-03-26
 cp lib/DBDefs.pm.sample lib/DBDefs.pm
 
-BROWSER_TARGET=legacy \
-    carton exec -- ./script/compile_resources.sh
+# Use webpack for Docker image builds — ensures rev-manifest.json format
+# matches what the webpack-built server.js SSR renderer expects.
+# Bun bundler is used for local dev (task build) where the manifest
+# format is self-consistent.
 BROWSER_TARGET=production \
     carton exec -- ./script/compile_resources.sh
 
 rm -f \
     lib/DBDefs.pm \
-    root/static/build/{jed-*.source.js,server.js}
+    root/static/build/jed-*.source.js
+
+# NOTE: server.js is NOT removed — DBDefs are externalized so server.js
+# loads them from disk at runtime. No recompilation needed at startup.
+
+# Remove ALL build-only packages from node_modules.
+# With DBDefs externalized in server.js, webpack is no longer needed
+# at runtime. This eliminates the last HIGH CVEs.
+echo "Removing build-only packages from node_modules..."
+rm -rf \
+    node_modules/webpack \
+    node_modules/webpack-node-externals \
+    node_modules/terser-webpack-plugin \
+    node_modules/serialize-javascript \
+    node_modules/less-loader \
+    node_modules/less-plugin-clean-css \
+    node_modules/imports-loader \
+    node_modules/babel-loader \
+    node_modules/@babel \
+    node_modules/babel-plugin-* \
+    node_modules/hermes-parser \
+    node_modules/flow-bin \
+    node_modules/flow-remove-types \
+    node_modules/eslint* \
+    node_modules/@eslint* \
+    node_modules/@stylistic \
+    node_modules/nodemon \
+    node_modules/tape \
+    node_modules/tap-* \
+    node_modules/nyc \
+    node_modules/istanbul* \
+    node_modules/trim-newlines \
+    node_modules/diff \
+    node_modules/cross-spawn \
+    node_modules/tar \
+    node_modules/glob \
+    node_modules/minimatch \
+    node_modules/shelljs \
+    node_modules/canonical-json \
+    node_modules/core-js

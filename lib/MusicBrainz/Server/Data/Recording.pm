@@ -18,25 +18,9 @@ use MusicBrainz::Server::Entity::Recording;
 use MusicBrainz::Server::Entity::Util::JSON qw( to_json_array );
 
 extends 'MusicBrainz::Server::Data::Entity';
-with 'MusicBrainz::Server::Data::Role::Relatable',
-     'MusicBrainz::Server::Data::Role::GIDRedirect',
-     'MusicBrainz::Server::Data::Role::Name',
-     'MusicBrainz::Server::Data::Role::Annotation' => { type => 'recording' },
-     'MusicBrainz::Server::Data::Role::GIDEntityCache',
-     'MusicBrainz::Server::Data::Role::DeleteAndLog' => {
-        type => 'recording',
-     },
-     'MusicBrainz::Server::Data::Role::PendingEdits' => {
-        table => 'recording',
-     },
+with 'MusicBrainz::Server::Data::Role::CoreEntity' => { type => 'recording' },
      'MusicBrainz::Server::Data::Role::Rating' => { type => 'recording' },
-     'MusicBrainz::Server::Data::Role::Tag' => { type => 'recording' },
-     'MusicBrainz::Server::Data::Role::LinksToEdit' => {
-        table => 'recording',
-     },
-     'MusicBrainz::Server::Data::Role::Merge',
-     'MusicBrainz::Server::Data::Role::Alias' => { type => 'recording' },
-     'MusicBrainz::Server::Data::Role::Collection';
+     'MusicBrainz::Server::Data::Role::Merge';
 
 sub _type { 'recording' }
 

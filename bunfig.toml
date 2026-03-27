@@ -1,0 +1,9 @@
+[test]
+# bun test runs utility tests that don't need a browser.
+# Browser tests (root/static/scripts/tests/) still use tape + Chrome.
+root = "./t/bun"
+# preload scripts can be added here if needed
+
+[install]
+# Use bun as the package manager
+auto = "fallback"

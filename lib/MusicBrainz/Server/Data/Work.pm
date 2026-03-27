@@ -17,19 +17,9 @@ use MusicBrainz::Server::Entity::WorkAttributeType;
 use MusicBrainz::Server::Translation qw( l );
 
 extends 'MusicBrainz::Server::Data::Entity';
-with 'MusicBrainz::Server::Data::Role::Relatable',
-     'MusicBrainz::Server::Data::Role::GIDRedirect',
-     'MusicBrainz::Server::Data::Role::Name',
-     'MusicBrainz::Server::Data::Role::Annotation' => { type => 'work' },
-     'MusicBrainz::Server::Data::Role::Alias' => { type => 'work' },
-     'MusicBrainz::Server::Data::Role::GIDEntityCache',
-     'MusicBrainz::Server::Data::Role::DeleteAndLog' => { type => 'work' },
+with 'MusicBrainz::Server::Data::Role::CoreEntity' => { type => 'work' },
      'MusicBrainz::Server::Data::Role::Rating' => { type => 'work' },
-     'MusicBrainz::Server::Data::Role::Tag' => { type => 'work' },
-     'MusicBrainz::Server::Data::Role::PendingEdits' => { table => 'work' },
-     'MusicBrainz::Server::Data::Role::LinksToEdit' => { table => 'work' },
      'MusicBrainz::Server::Data::Role::Merge',
-     'MusicBrainz::Server::Data::Role::Collection',
      'MusicBrainz::Server::Data::Role::ValueSet' => {
         entity_type         => 'work',
         plural_value_type   => 'languages',

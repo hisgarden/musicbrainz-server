@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<!--
+  MusicBrainz Template Renderer — macOS LaunchAgent
+
+  The template renderer is a Node.js/Bun process that renders React
+  components server-side. It must be running for the web UI to work.
+
+  Install:
+    cp contrib/macos/com.musicbrainz.renderer.plist ~/Library/LaunchAgents/
+    launchctl load ~/Library/LaunchAgents/com.musicbrainz.renderer.plist
+
+  Uninstall:
+    launchctl unload ~/Library/LaunchAgents/com.musicbrainz.renderer.plist
+
+  Logs:
+    tail -f /tmp/musicbrainz-renderer.log
+-->
+<dict>
+    <key>Label</key>
+    <string>com.musicbrainz.renderer</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>perl</string>
+        <string>script/start_renderer.pl</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <!-- UPDATE THIS to your musicbrainz-server checkout path -->
+    <string>/Users/YOU/musicbrainz-server</string>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>KeepAlive</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/musicbrainz-renderer.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/musicbrainz-renderer.err.log</string>
+</dict>
+</plist>

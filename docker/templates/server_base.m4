@@ -1,11 +1,12 @@
 m4_include(`macros.m4')m4_dnl
-FROM metabrainz/base-image:jammy-1.0.1-v0.4
+FROM phusion/baseimage:jammy-1.0.1
 
 ARG DEBIAN_FRONTEND=noninteractive
 
 run_with_apt_cache \
     keep_apt_cache && \
-    apt_install(`rsync sudo')
+    apt_install(`rsync sudo curl wget unzip iputils-ping') && \
+    apt-get upgrade -y -o Dpkg::Options::="--force-confold"
 
 setup_mbs_root()
 

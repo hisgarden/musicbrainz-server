@@ -15,24 +15,24 @@ Prerequisites
 1.  A Unix based operating system
 
     The MusicBrainz development team uses a variety of Linux distributions, but
-    Mac OS X will work just fine, if you're prepared to potentially jump through
-    some hoops. If you are running Windows we recommend you set up a Ubuntu virtual
-    machine.
-
-    **This document will assume you are using Ubuntu (at least 14.04) for its
-    instructions.**
+    macOS works well too. If you are running Windows we recommend WSL2 or a
+    Ubuntu virtual machine.
 
 2.  Perl (at least version 5.38)
 
-    Perl comes bundled with most Linux operating systems, you can check your
-    installed version of Perl with:
+    Check your installed version:
 
         perl -v
 
+    **macOS:** The system Perl is too old. Install via Homebrew:
+
+        brew install perl
+
+    Or use a version manager (`plenv` or `perlbrew`) for multiple versions.
+
 3.  PostgreSQL (at least version 16)
 
-    PostgreSQL version 16 or higher is required, along with its development
-    libraries. To install using packages, run the following:
+    **Ubuntu/Debian:**
 
         POSTGRES_VERSION=16 \
         sudo apt-get install \
@@ -40,92 +40,107 @@ Prerequisites
             postgresql-contrib-${POSTGRES_VERSION} \
             postgresql-server-dev-${POSTGRES_VERSION}
 
-    If needed, packages of all supported PostgreSQL versions for various Ubuntu
-    releases are available from the
+    Packages for all supported versions are available from the
     [PostgreSQL apt repository](http://www.postgresql.org/download/linux/ubuntu/).
 
-    Alternatively, you may compile PostgreSQL from source, but then make sure to
-    also compile the cube and earthdistance extensions found in the contrib
-    directory. The database import script will take care of installing those
-    extensions into the database when it creates the database for you.
+    **macOS (Homebrew):**
+
+        brew install postgresql@16
+        brew services start postgresql@16
+
+    Ensure `pg_config` is in your PATH:
+
+        echo ‘export PATH="/opt/homebrew/opt/postgresql@16/bin:$PATH"’ >> ~/.zshrc
 
 4.  Git
 
-    The MusicBrainz development team uses Git for their DVCS. To install Git,
-    run the following:
+    **Ubuntu/Debian:**
 
         sudo apt-get install git
 
+    **macOS:** Git is included with Xcode Command Line Tools:
+
+        xcode-select --install
+
 5.  Redis
 
-    Sessions and cached entities are stored in Redis, so a running Redis server
-    is required. Redis can be installed with the following command and will not
-    need any further configuration:
+    Sessions and cached entities are stored in Redis.
+
+    **Ubuntu/Debian:**
 
         sudo apt-get install redis-server
 
+    **macOS:**
+
+        brew install redis
+        brew services start redis
+
     The databases and key prefix used by musicbrainz can be configured
-    in lib/DBDefs.pm.  The defaults should be fine if you don't use
+    in lib/DBDefs.pm. The defaults should be fine if you don’t use
     your redis install for anything else.
 
-6.  Node.js (at least version 20.9.0) and Yarn
+6.  Bun (recommended) or Node.js + Yarn
 
-    Node.js is required to build (and optionally minify) our JavaScript and CSS.
-    If you plan on accessing musicbrainz-server inside a web browser, you should
-    install Node and the package manager Yarn.
+    Bun is the recommended JavaScript runtime for this fork. It replaces
+    Node.js, Yarn, and webpack for faster builds (~2s vs ~60s).
 
-    We currently run Node.js v20 LTS in production. (The first LTS release of
-    v20 was v20.9.0.) If your release of Ubuntu doesn't have such a version
-    of Node.js in its repositories, we can recommended the NodeSource binary
-    distributions, which we also use in production:
+    **Install Bun (all platforms):**
 
-        https://github.com/nodesource/distributions#installation-instructions
+        curl -fsSL https://bun.sh/install | bash
 
-    To install Node.js from either the Ubuntu or NodeSource repositories, run:
+    Or via Homebrew (macOS):
+
+        brew install oven-sh/bun/bun
+
+    Verify: `bun --version` (requires 1.0+).
+
+    **Alternative: Node.js + Yarn (upstream compatible)**
+
+    If you prefer the upstream toolchain, install Node.js v20 LTS and Yarn:
+
+    **Ubuntu/Debian:**
 
         sudo apt-get install nodejs
-
-    Depending on your Ubuntu version, another package might be required, too:
-
-        sudo apt-get install nodejs-legacy
-
-    This is only needed where it exists, so a warning about the package not being
-    found is not a problem.
-
-    Next you need a modern version of Yarn to install the JS dependencies.
-    Yarn can be installed using the `corepack` command, which is bundled with
-    Node.js. By default, corepack will install `yarn` to /usr/local/bin,
-    so `sudo` may be required. Alternatively, you can specify where to
-    install `yarn` via the `--install-directory` flag. The specified
-    directory should be in your `$PATH`.
-
-    Note that if you have Yarn 1 (Classic) installed on your system via `npm`
-    or `apt`, this may override it depending on the installation directory.
-    If Yarn 1 (Classic) isn't required by any other project on your system,
-    this likely won't cause any issues, but in that case it's recommended
-    to uninstall it first.
-
-        # installs yarn to /usr/local/bin
         sudo corepack enable
 
-        # alternate example: installs yarn to ~/bin without sudo
-        corepack enable --install-directory=~/bin
+    **macOS:**
+
+        brew install node@20
+        corepack enable
 
 7.  Standard Development Tools
 
-    In order to install some of the required Perl and Postgresql modules, you'll
-    need a C compiler and make. You can install a basic set of development tools
-    with the command:
+    **Ubuntu/Debian:**
 
         sudo apt-get install build-essential
 
+    **macOS:**
+
+        xcode-select --install
+
+    For Perl modules that require ICU:
+
+        brew install icu4c pkg-config
+        export PKG_CONFIG_PATH="/opt/homebrew/opt/icu4c/lib/pkgconfig"
+
 8.  Script dependencies
 
-    In order to run the script importing dumps, you’ll need the `file` command.
-    And to run one-off scripts, you’ll need the `ts` command which is provided
-    by the `moreutils` package. If needed, you can install it with the command:
+    **Ubuntu/Debian:**
 
         sudo apt-get install file moreutils
+
+    **macOS:**
+
+        brew install moreutils
+
+9.  Task runner (optional but recommended)
+
+    This fork uses [Task](https://taskfile.dev) for development commands:
+
+        brew install go-task    # macOS
+        # or: sh -c "$(curl --location https://taskfile.dev/install.sh)" -- -d -b ~/.local/bin
+
+    Then run `task` to see all available commands.
 
 Server configuration
 --------------------
@@ -234,17 +249,23 @@ Below outlines how to setup MusicBrainz server with local::lib.
 Building static web resources
 -------------------------------
 
-To build everything necessary to access the server in a web browser (CSS, JavaScript), run the following command:
+**With Bun (recommended):**
+
+    bun install
+    bun bun-build.mjs client server
+
+Or via the Taskfile:
+
+    task build
+
+**With webpack (upstream compatible):**
 
     ./script/compile_resources.sh
 
-If you encounter an error running the command above, follow this section [Translations](#translations) until **4. install translations**.
-It will generate the necessary files for the build to succeed.
+If you encounter an error, follow the [Translations](#translations) section
+until **4. install translations** to generate necessary files first.
 
-This command below takes care of installing Node.js dependencies for you, including
-development dependencies. If you're just setting up a mirror and don't plan
-to hack on any code, you can save a bit of time and space by excluding the
-devDependencies (listed in package.json):
+For production mirrors (skip devDependencies):
 
     NODE_ENV=production ./script/compile_resources.sh
 

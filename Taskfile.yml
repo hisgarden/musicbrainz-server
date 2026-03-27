@@ -1,0 +1,462 @@
+# yaml-language-server: $schema=
+version: "3"
+
+# =============================================
+# MusicBrainz Server Fork — TDD Refactoring
+# Supply chain + performance focused (P0–P6)
+# =============================================
+
+vars:
+  PROVE: prove -l
+  PROVE_V: prove -lv
+  NODE_BIN: ./node_modules/.bin
+  MB_ROOT:
+    sh: cd "$(dirname "${BASH_SOURCE[0]:-$0}")" && pwd
+
+tasks:
+  # =====================
+  # DEFAULT — Show workflow
+  # =====================
+  default:
+    desc: Show TDD refactoring workflow and available commands
+    silent: true
+    cmds:
+      - |
+        echo "================================================"
+        echo "  MusicBrainz Server Fork — TDD Refactoring"
+        echo "================================================"
+        echo ""
+        echo "  TDD WORKFLOW (run before & after every change):"
+        echo ""
+        echo "    task guard        - Full regression gate (lint + test)"
+        echo "    task guard:quick  - Fast feedback (lint + unit only)"
+        echo ""
+        echo "  TEST COMMANDS:"
+        echo "    task test         - All Perl tests"
+        echo "    task test:unit    - Unit tests only (Data, Entity, Edit)"
+        echo "    task test:ctrl    - Controller/integration tests"
+        echo "    task test:edit    - Edit system tests"
+        echo "    task test:db      - pgTAP database tests"
+        echo "    task test:js      - JavaScript tests"
+        echo "    task test:one -- 'Pattern'  - Single test by pattern"
+        echo ""
+        echo "  LINT COMMANDS:"
+        echo "    task lint         - All linters (Perl + JS + Flow)"
+        echo "    task lint:perl    - Perl::Critic"
+        echo "    task lint:js      - ESLint"
+        echo "    task lint:flow    - Flow type check"
+        echo "    task lint:style   - Author tests (EOL, tabs)"
+        echo ""
+        echo "  BUILD COMMANDS:"
+        echo "    task build        - Compile all resources"
+        echo "    task build:client - Client JS/CSS only"
+        echo "    task build:server - Server bundle only"
+        echo "    task build:watch  - Watch mode (dev)"
+        echo ""
+        echo "  SETUP COMMANDS:"
+        echo "    task setup        - Install all dependencies"
+        echo "    task setup:db     - Create/reset test database"
+        echo "    task setup:selenium-db - Create Selenium test database"
+        echo ""
+        echo "  REFACTORING PHASES:"
+        echo "    task p0           - Phase 0: Security hotfix checks"
+        echo "    task p1           - Phase 1: Supply chain audit"
+        echo ""
+        echo "  OPERATIONS:"
+        echo "    task dev          - Start dev server"
+        echo "    task i18n         - Build translation files"
+        echo ""
+
+  # =====================
+  # TDD GUARDS
+  # =====================
+  guard:
+    desc: "Full regression gate — lint + all tests (run before every commit)"
+    cmds:
+      - task: lint
+      - task: test
+      - |
+        echo ""
+        echo "  ✓ Full regression gate PASSED"
+
+  guard:quick:
+    desc: "Fast feedback — lint + unit tests only (~2 min)"
+    cmds:
+      - task: lint:perl
+      - task: lint:js
+      - task: test:unit
+      - |
+        echo ""
+        echo "  ✓ Quick guard PASSED"
+
+  # =====================
+  # TEST COMMANDS
+  # =====================
+  test:
+    desc: Run all Perl tests (unit + integration + edit)
+    cmds:
+      - |
+        echo "Running all Perl tests..."
+        {{.PROVE}} t/tests.t
+
+  test:unit:
+    desc: "Unit tests only — Data, Entity, Validation, Filters"
+    cmds:
+      - |
+        echo "Running unit tests (Data + Entity + Validation)..."
+        {{.PROVE}} t/tests.t :: --tests '(Data::|Entity::|Validation|Filters|Constants)'
+
+  test:ctrl:
+    desc: Controller and integration tests
+    cmds:
+      - |
+        echo "Running controller tests..."
+        {{.PROVE}} t/tests.t :: --tests 'Controller::'
+
+  test:edit:
+    desc: Edit system tests
+    cmds:
+      - |
+        echo "Running edit tests..."
+        {{.PROVE}} t/tests.t :: --tests 'Edit::'
+
+  test:ws:
+    desc: Web service / API tests
+    cmds:
+      - |
+        echo "Running web service tests..."
+        {{.PROVE}} t/tests.t :: --tests 'WS::'
+
+  test:db:
+    desc: pgTAP database constraint and trigger tests
+    cmds:
+      - |
+        echo "Running pgTAP tests..."
+        eval $(perl -Ilib script/database_configuration TEST)
+        {{.PROVE_V}} --source pgTAP t/pgtap/* t/pgtap/unused-tags/*
+
+  test:js:
+    desc: JavaScript tests (bun test + browser tape tests)
+    cmds:
+      - |
+        echo "Running bun tests (t/bun/)..."
+        bun test
+        echo ""
+        echo "Running browser tests (tape via headless Chrome)..."
+        echo "  (requires: NO_DEPS_INSTALL=1 script/compile_resources.sh tests)"
+        echo "  (then: node t/web.js)"
+
+  test:selenium:
+    desc: Selenium browser tests (requires Chrome + test DB)
+    cmds:
+      - |
+        echo "Running Selenium tests..."
+        ./t/selenium.js
+
+  test:one:
+    desc: "Run a single test by pattern — task test:one -- 'Data::Artist'"
+    cmds:
+      - |
+        echo "Running test matching: {{.CLI_ARGS}}"
+        {{.PROVE_V}} t/tests.t :: --tests '{{.CLI_ARGS}}'
+
+  test:coverage:
+    desc: "Perl code coverage via Devel::Cover (slow — generates HTML report)"
+    cmds:
+      - |
+        echo "Running Perl tests with Devel::Cover..."
+        echo "(This is significantly slower than regular tests)"
+        rm -rf cover_db cover_html
+        HARNESS_PERL_SWITCHES="-MDevel::Cover=-db,cover_db,-ignore,^t/,-ignore,/carton-local/" \
+            {{.PROVE}} t/tests.t || true
+        echo "Generating HTML report..."
+        cover -report html -outputdir cover_html cover_db
+        echo "  Coverage report: cover_html/coverage.html"
+
+  test:all:
+    desc: "Full CI-equivalent test suite (Perl + pgTAP + JS)"
+    cmds:
+      - task: test
+      - task: test:db
+      - task: test:js
+      - |
+        echo ""
+        echo "  ✓ All test suites PASSED"
+
+  # =====================
+  # LINT COMMANDS
+  # =====================
+  lint:
+    desc: Run all linters (Perl::Critic + ESLint + Flow)
+    cmds:
+      - task: lint:perl
+      - task: lint:js
+      - task: lint:flow
+      - |
+        echo ""
+        echo "  ✓ All linters PASSED"
+
+  lint:perl:
+    desc: Perl::Critic static analysis
+    cmds:
+      - |
+        echo "Running Perl::Critic..."
+        {{.PROVE}} t/critic.t
+
+  lint:js:
+    desc: ESLint JavaScript linting
+    cmds:
+      - |
+        echo "Running ESLint..."
+        {{.NODE_BIN}}/eslint --max-warnings 0 .
+
+  lint:flow:
+    desc: Flow type checking
+    cmds:
+      - |
+        echo "Running Flow type check..."
+        {{.NODE_BIN}}/flow
+
+  lint:style:
+    desc: Author style tests (EOL, tabs)
+    cmds:
+      - |
+        echo "Running style checks..."
+        {{.PROVE_V}} t/author/eol.t t/author/notabs.t
+
+  # =====================
+  # BUILD COMMANDS
+  # =====================
+  build:
+    desc: Compile all resources via Bun (JS + CSS)
+    cmds:
+      - |
+        echo "Compiling all resources via Bun..."
+        bun bun-build.mjs client server
+
+  build:client:
+    desc: Compile client JS/CSS only (Bun)
+    cmds:
+      - |
+        echo "Compiling client resources..."
+        bun bun-build.mjs client
+
+  build:server:
+    desc: Compile server bundle only (Bun)
+    cmds:
+      - |
+        echo "Compiling server resources..."
+        bun bun-build.mjs server
+
+  build:webpack:
+    desc: Compile via webpack (legacy fallback)
+    cmds:
+      - |
+        echo "Compiling via webpack..."
+        NO_DEPS_INSTALL=1 script/compile_resources.sh default
+
+  build:watch:
+    desc: Compile in watch mode (webpack — Bun watch TODO)
+    cmds:
+      - script/compile_resources.sh --watch
+
+  # =====================
+  # SETUP COMMANDS
+  # =====================
+  setup:
+    desc: Install all dependencies (Perl + JS)
+    cmds:
+      - |
+        echo "Installing Perl dependencies..."
+        cpanm --installdeps .
+        echo ""
+        echo "Installing JS dependencies..."
+        bun install
+        echo ""
+        echo "  ✓ Dependencies installed"
+
+  setup:db:
+    desc: Create or reset test database
+    cmds:
+      - |
+        echo "Setting up test database..."
+        script/create_test_db.sh
+        echo "  ✓ Test database ready"
+
+  setup:selenium-db:
+    desc: Create Selenium test database
+    cmds:
+      - |
+        echo "Setting up Selenium test database..."
+        script/create_test_db.sh SELENIUM
+        echo "  ✓ Selenium test database ready"
+
+  # =====================
+  # REFACTORING PHASE CHECKS
+  # =====================
+  p0:
+    desc: "Phase 0 — Security hotfix pre-checks"
+    silent: true
+    cmds:
+      - |
+        echo "================================================"
+        echo "  Phase 0 — Security Hotfix Checks"
+        echo "================================================"
+        echo ""
+
+        echo "--- R0.1: jQuery CVE fix (version check) ---"
+        JQUERY_VER=$(node -e "console.log(require('./package.json').dependencies.jquery || 'MISSING')" 2>/dev/null)
+        if echo "$JQUERY_VER" | grep -qE '^[12]\.' ; then
+          echo "  FAIL: jQuery $JQUERY_VER has known CVEs — upgrade to 3.7.1+"
+        elif [ "$JQUERY_VER" = "MISSING" ]; then
+          echo "  PASS: jQuery removed from dependencies"
+        else
+          echo "  PASS: jQuery $JQUERY_VER (CVEs fixed in 3.5.0+)"
+        fi
+        JQUERY_REFS=$(grep -rl 'jquery\|jQuery' root/static/ --include='*.js' --include='*.tt' 2>/dev/null | wc -l | tr -d ' ')
+        echo "  INFO: $JQUERY_REFS files still import jQuery (full removal deferred)"
+        echo ""
+
+        echo "--- R0.2: qx() backtick calls in DBDefs ---"
+        QX_COUNT=$(grep -c 'qx(' lib/DBDefs/Default.pm 2>/dev/null || echo 0)
+        if [ "$QX_COUNT" -gt 0 ]; then
+          echo "  FAIL: $QX_COUNT qx() calls in lib/DBDefs/Default.pm"
+          grep -n 'qx(' lib/DBDefs/Default.pm 2>/dev/null
+        else
+          echo "  PASS: No qx() calls found"
+        fi
+        echo ""
+
+        echo "--- R0.3: jQuery file existence ---"
+        if [ -f "root/static/lib/jquery-1.11.2.min.js" ]; then
+          echo "  FAIL: root/static/lib/jquery-1.11.2.min.js still exists"
+        else
+          echo "  PASS: jQuery file removed"
+        fi
+        echo ""
+
+        echo "--- R0.4: Outdated deps quick check ---"
+        echo "  Run 'bun audit' or 'yarn npm audit' for full vulnerability report"
+        echo ""
+
+  p1:
+    desc: "Phase 1 — Supply chain audit"
+    silent: true
+    cmds:
+      - |
+        echo "================================================"
+        echo "  Phase 1 — Supply Chain Audit"
+        echo "================================================"
+        echo ""
+
+        echo "--- Dependency counts ---"
+        PROD_DEPS=$(node -e "console.log(Object.keys(require('./package.json').dependencies || {}).length)")
+        DEV_DEPS=$(node -e "console.log(Object.keys(require('./package.json').devDependencies || {}).length)")
+        echo "  Production deps: $PROD_DEPS"
+        echo "  Dev deps:        $DEV_DEPS"
+        echo "  Total:           $(($PROD_DEPS + $DEV_DEPS))"
+        echo ""
+
+        echo "--- Webpack/Babel/Flow presence ---"
+        for pkg in webpack babel-loader @babel/core flow-bin; do
+          if grep -q "\"$pkg\"" package.json 2>/dev/null; then
+            echo "  PRESENT: $pkg (target for removal)"
+          else
+            echo "  GONE:    $pkg"
+          fi
+        done
+        echo ""
+
+        echo "--- Yarn vs Bun ---"
+        if [ -f "yarn.lock" ]; then
+          echo "  PRESENT: yarn.lock (migrate to bun.lock)"
+        fi
+        if [ -f "bun.lock" ] || [ -f "bun.lockb" ]; then
+          echo "  PRESENT: bun.lock (migration done)"
+        fi
+        echo ""
+
+        echo "--- Bun bundler ---"
+        if [ -f "bun-build.mjs" ]; then
+          echo "  PRESENT: bun-build.mjs (Bun bundler replaces webpack)"
+          echo "  Run: bun bun-build.mjs client server"
+        else
+          echo "  MISSING: bun-build.mjs not found"
+        fi
+        echo ""
+
+        echo "--- node_modules size ---"
+        if [ -d "node_modules" ]; then
+          du -sh node_modules | awk '{print "  node_modules: " $1}'
+        fi
+        echo ""
+
+  # =====================
+  # DEVELOPMENT
+  # =====================
+  dev:
+    desc: Start development server
+    cmds:
+      - |
+        echo "Starting MusicBrainz dev server..."
+        script/musicbrainz_server.pl
+
+  i18n:
+    desc: Build translation files
+    cmds:
+      - |
+        echo "Building translations..."
+        make -C po all_quiet deploy
+        echo "  ✓ Translations built"
+
+  # =====================
+  # SBOM & SECURITY
+  # =====================
+  sbom:
+    desc: Generate SBOM (SPDX + CycloneDX) for Docker image
+    cmds:
+      - |
+        echo "Generating SBOM for musicbrainz-server:arm64..."
+        mkdir -p sbom
+        syft musicbrainz-server:arm64 \
+          -o spdx-json=sbom/musicbrainz-server-arm64.spdx.json \
+          -o cyclonedx-json=sbom/musicbrainz-server-arm64.cdx.json
+        echo "  ✓ SBOM written to sbom/"
+
+  scan:
+    desc: Vulnerability scan Docker image (Grype)
+    cmds:
+      - |
+        echo "Scanning musicbrainz-server:arm64 for vulnerabilities..."
+        grype musicbrainz-server:arm64 --output table --fail-on critical | tee sbom/grype-scan-arm64.txt
+        echo ""
+        echo "Summary:"
+        grep -c 'High' sbom/grype-scan-arm64.txt || true
+        echo " High"
+        grep -c 'Critical' sbom/grype-scan-arm64.txt || true
+        echo " Critical"
+
+  audit:
+    desc: Full security audit (SBOM + scan + deps)
+    cmds:
+      - task: sbom
+      - task: scan
+      - |
+        echo ""
+        echo "  ✓ Security audit complete"
+
+  docker:build:
+    desc: Build ARM64 Docker image
+    cmds:
+      - |
+        echo "Building ARM64 image..."
+        make -C docker config
+        docker build --platform linux/arm64 -f docker/Dockerfile.website -t musicbrainz-server:arm64 .
+
+  docker:run:
+    desc: Run hardened ARM64 container (requires musicbrainz-docker backend)
+    cmds:
+      - |
+        echo "Starting hardened ARM64 container..."
+        docker compose -f docker/docker-compose.server.yml up -d
+        echo "  Web UI: http://musicbrainz-arm64.orb.local:5000/"
